@@ -74,7 +74,8 @@ rather than a video or a static comic.
 
 ## Getting started
 
-Requirements: Node.js `^22.18.0 || >=24.12.0` and [pnpm](https://pnpm.io).
+Requirements: Node.js `^24.22.3 || >=26.13.1` (the patch levels that include the November 2026
+security fixes) and [pnpm](https://pnpm.io).
 
 ```sh
 pnpm install --frozen-lockfile
