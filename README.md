@@ -80,15 +80,15 @@ security fixes) and [pnpm](https://pnpm.io).
 ```sh
 pnpm install --frozen-lockfile
 pnpm dev        # dev server, http://localhost:5173
-pnpm build      # art sync (needs Python) + type-check + production build into dist/
-pnpm build:static  # type-check + production build only, no Python (used for deployment)
+pnpm build      # type-check + production build into dist/ (no Python needed)
+pnpm build:art  # the same, preceded by art sync (needs Python)
 pnpm preview    # serve the production build
 ```
 
-`pnpm dev` and `pnpm build` first run `pnpm art:sync`, which needs Python 3.10+ and Pillow with
+`pnpm dev` and `pnpm build:art` first run `pnpm art:sync`, which needs Python 3.10+ and Pillow with
 WebP support (`art-pipeline-v3/requirements.txt`). The generated registry is already committed
-(`src/engine/art.generated.json`), so you can skip Python entirely with `pnpm exec vite` and
-`pnpm exec vite build`.
+(`src/engine/art.generated.json`), so `pnpm build` works without Python — that is the command a
+static host such as Cloudflare Pages runs. Run `pnpm build:art` after changing artwork.
 
 Useful URL parameters: `?ktx=0` / `?ktx=1` turns compressed textures off / on (they are on by
 default on touch devices), `?lite=0` / `?lite=1` switches the lighter effects profile, and
