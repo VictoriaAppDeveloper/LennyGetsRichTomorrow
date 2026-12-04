@@ -80,7 +80,8 @@ security fixes) and [pnpm](https://pnpm.io).
 ```sh
 pnpm install --frozen-lockfile
 pnpm dev        # dev server, http://localhost:5173
-pnpm build      # type-check + production build into dist/
+pnpm build      # art sync (needs Python) + type-check + production build into dist/
+pnpm build:static  # type-check + production build only, no Python (used for deployment)
 pnpm preview    # serve the production build
 ```
 
