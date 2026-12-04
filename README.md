@@ -10,7 +10,7 @@
 
 Vue 3 · Three.js · TypeScript · Vite
 
-<!-- TODO: add the live demo link here -->
+**[▶ Live demo](https://lennygetsrichtomorrow.gh3dhl783.workers.dev/)**
 
 </div>
 
@@ -88,11 +88,32 @@ pnpm preview    # serve the production build
 `pnpm dev` and `pnpm build:art` first run `pnpm art:sync`, which needs Python 3.10+ and Pillow with
 WebP support (`art-pipeline-v3/requirements.txt`). The generated registry is already committed
 (`src/engine/art.generated.json`), so `pnpm build` works without Python — that is the command a
-static host such as Cloudflare Pages runs. Run `pnpm build:art` after changing artwork.
+static host such as Cloudflare runs. Run `pnpm build:art` after changing artwork.
 
 Useful URL parameters: `?ktx=0` / `?ktx=1` turns compressed textures off / on (they are on by
 default on touch devices), `?lite=0` / `?lite=1` switches the lighter effects profile, and
 `?gyro=debug` shows a small performance overlay (fps, slowest frame, texture memory, draw calls).
+
+### Rendering the demo video
+
+The demo videos are rendered frame by frame: a virtual clock steps the page by exactly 1/60 s,
+so the result is smooth no matter how fast the machine is. Playwright drives a scripted tour
+(scroll, close-ups, mini-games), takes a screenshot per frame, and ffmpeg encodes the MP4.
+
+```sh
+pnpm add -D playwright-core   # once; also needs Google Chrome (or CHROMIUM_PATH) and ffmpeg
+pnpm render:video             # renders/lenny-tour.mp4, 1920 × 1080, 30 fps
+pnpm render:mobile            # renders/lenny-tour-mobile.mp4, 780 × 1688
+pnpm render:stills            # renders/contra/*.jpg, 1600 × 1200, one per panel
+```
+
+A visible browser window is used so the real GPU draws the scene (`RENDER_HEADLESS=1` renders
+without a window, but much slower).
+
+Options: `--slow=1.5` slows the animation itself (slow motion) and `--pace=1.5` stretches the
+pauses and transitions (both default to 1.5; `1` is the original speed). The bitrate is capped so the
+file stays under `--max-mb` (150 by default, Contra's limit is 200 MB); `--encode-only` re-encodes
+the existing frames, e.g. `pnpm render:video --encode-only --max-mb=120`.
 
 ## Project structure
 

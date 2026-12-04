@@ -39,6 +39,9 @@ importers:
       npm-run-all2:
         specifier: ^9.0.3
         version: 9.0.4
+      playwright-core:
+        specifier: ^1.65.2
+        version: 1.65.2
       typescript:
         specifier: ~6.0.0
         version: 6.0.3
@@ -767,6 +770,11 @@ packages:
   pidtree@1.0.0:
     resolution: {integrity: sha512-avfAvjB9Dd0wdj3rjJX//yS+G79OO0KrS5pJHFJENjYGX6N4SMgEDBBI/yFy0lloOYSaC6XQxzpOAMPfSYFV/Q==}
     engines: {node: '>=18'}
+    hasBin: true
+
+  playwright-core@1.65.2:
+    resolution: {integrity: sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==}
+    engines: {node: '>=20'}
     hasBin: true
 
   postcss@8.5.33:
@@ -1647,6 +1655,8 @@ snapshots:
   picomatch@4.0.7: {}
 
   pidtree@1.0.0: {}
+
+  playwright-core@1.65.2: {}
 
   postcss@8.5.33:
     dependencies:
