@@ -1,0 +1,7 @@
+Use case: precise-object-edit
+Asset type: ONE animation cell for dima, mouth_speech_i. NOT a sprite sheet.
+Input image: exact 320x320 crop from the approved pose; sole reference for identity, line weight, scale and pixel registration. Treat the input as a fixed canvas, DO NOT recenter, enlarge or reposition the features.
+Primary request: Speaking the vowel EE, horizontally stretched mouth with visible paper teeth, narrower vertically than AH.
+Output ONE square canvas representing the SAME 320x320 coordinates. Draw ONLY the mouth, with a small flat opaque paper #F4F3EE backing that covers the old mouth inside these exact rectangles (x0,y0,x1,y1; bounds exclusive): [[144, 178, 190, 205]]. All pixels outside those rectangles must be transparent. Keep placement and perspective pixel-registered to the reference. At higher output resolution scale ALL coordinates proportionally, preserving the full canvas including empty margins.
+Do not draw any other facial features, eyebrows, nose, hair, ears, jaw, neck, clothes or green background. Do not copy the full face. Keep all non-target features transparent. For Dima never redraw or move the eyeglass frames; eye changes stay inside the lenses.
+Style: exact same black-and-white linocut outline as the reference; simple few bold slightly irregular ink strokes. Palette only ink #0C0C0C and paper #F4F3EE; binary transparency. No gray, gradients, blur, shading, hatching, antialiasing or extra pink. No text, labels, numbers, symbols, watermarks, signature. No guide boxes.

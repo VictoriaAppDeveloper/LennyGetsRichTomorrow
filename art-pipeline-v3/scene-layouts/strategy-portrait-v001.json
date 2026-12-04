@@ -1,0 +1,225 @@
+{
+  "scene_id": "strategy",
+  "variant": "portrait",
+  "status": "approved_visual",
+  "approval_scope": "Master and four layers accepted; portrait runtime not verified.",
+  "source_asset": "strategy_p_master",
+  "source_candidate": "art-pipeline-v3/candidates/strategy_p_master/v003.webp",
+  "source_game_path": "public/art/v3/_masters/strategy_p.webp",
+  "source_sha256": "fb8168f0e956d5f559645fa914802ac5fea8997bd2ac83bc692de36abfa8f5fb",
+  "approval_record": "art-pipeline-v3/runs/strategy_p_master/20261130T201140140799Z/approval.json",
+  "canvas": [
+    1200,
+    1800
+  ],
+  "group_preview": {
+    "source_sha256": "88f37a5fd99cea391585347c7234107ae45848dbc574fe7bc3595ab2f28ca46a",
+    "source_size": [
+      1200,
+      1800
+    ],
+    "phone_crop": [
+      184,
+      0,
+      1016,
+      1800
+    ],
+    "phone_size": [
+      390,
+      844
+    ],
+    "visible_actor_height": 756,
+    "visible_actor_fraction": 0.42,
+    "actors": [
+      {
+        "id": "dima",
+        "source": "public/art/v3/dima/pose.webp",
+        "source_sha256": "554e020a89d964138a2ccbdd998f39dcf9902a788e912384ad31354ec3ae6539",
+        "source_alpha_bbox": [
+          199,
+          100,
+          796,
+          1968
+        ],
+        "display_size": [
+          242,
+          756
+        ],
+        "origin": [
+          189,
+          684
+        ],
+        "center_x": 310,
+        "visible_feet_y": 1440
+      },
+      {
+        "id": "lyokha",
+        "source": "public/art/v3/lyokha/pose.webp",
+        "source_sha256": "8a694836095a9e829e5012599e8693f3cf131ee713731261edb21dc582707730",
+        "source_alpha_bbox": [
+          131,
+          22,
+          841,
+          2029
+        ],
+        "display_size": [
+          267,
+          756
+        ],
+        "origin": [
+          447,
+          684
+        ],
+        "center_x": 580,
+        "visible_feet_y": 1440
+      }
+    ],
+    "feet_y": 1440,
+    "scope": "Static composition only; game camera/parallax not verified.",
+    "source": "composite.webp"
+  },
+  "zones_normalized": {
+    "header": [
+      0,
+      0,
+      1,
+      0.12
+    ],
+    "actor_floor": [
+      0,
+      0.62,
+      1,
+      0.8
+    ],
+    "dialogue": [
+      0.2,
+      0.8,
+      0.8,
+      1
+    ],
+    "central60": [
+      0.2,
+      0,
+      0.8,
+      1
+    ]
+  },
+  "master_object_bounds": {
+    "napkin_including_outline_and_shadow": [
+      780,
+      1028,
+      964,
+      1110
+    ],
+    "black_cup_approx": [
+      913,
+      951,
+      1008,
+      1020
+    ]
+  },
+  "candidate_layers": {
+    "strategy_p_far": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "opaque",
+      "binary_alpha": true,
+      "sha256": "d71ccb4b521c775099825eb6c388c1ea4062d14d8c9117b16e7a95d6340485c0",
+      "visible_bounds": [
+        0,
+        0,
+        1200,
+        1800
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "group_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/strategy/layers-review-v002/technical-review.json"
+    },
+    "strategy_p_mid": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "8330058183dbb365fa0d0d5d49b7366cd7445825064feb95efb502094accb2f4",
+      "visible_bounds": [
+        0,
+        655,
+        1200,
+        1369
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "group_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/strategy/layers-review-v002/technical-review.json",
+      "pink_component_count": 1,
+      "pink_pixels": 2686
+    },
+    "strategy_p_near": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "05a40044b8f3ca70b89c270a944d32bf5ee4c925bf55912ffca5fa1af4281836",
+      "visible_bounds": [
+        0,
+        1565,
+        201,
+        1800
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "group_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/strategy/layers-review-v002/technical-review.json"
+    },
+    "strategy_p_obj_napkin": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "a3c9dbb5f09eff7152618f67bb7ec21043a02701853cb7e425e3e01960bb5c75",
+      "visible_bounds": [
+        780,
+        1029,
+        963,
+        1109
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "group_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/strategy/layers-review-v002/technical-review.json",
+      "blank_paper_pixels": 7719
+    }
+  },
+  "anim_boxes": {},
+  "animation_placement": "Reuse accepted steam sheet later; no new animation generated, runtime placement not connected.",
+  "nonblocking_limitations": [
+    "Secondary blackcup partially cropped in central60; complete on390x844phone.",
+    "14napkinoutline/shadow inkpixels beyond central60; blankpaper inside."
+  ],
+  "browser_verified": false,
+  "runtime_connected": false,
+  "candidate_review": "art-pipeline-v3/candidates/mobile_portrait/strategy/layers-review-v002/index.html",
+  "static_review": "art-pipeline-v3/candidates/mobile_portrait/strategy/layers-review-v002/technical-review.json",
+  "layer_acceptance": {
+    "record": "art-pipeline-v3/runs/mobile_portrait_strategy_publication/v001/approval.json",
+    "accepted_at": "2026-11-30T20:38:29.861968+00:00",
+    "scope": "Art only"
+  }
+}

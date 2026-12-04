@@ -1,0 +1,298 @@
+{
+  "scene_id": "finale",
+  "status": "approved_visual",
+  "source_asset": "finale_master",
+  "source_candidate": "art-pipeline-v3/candidates/finale_master/v001.webp",
+  "source_sha256": "3e1648bb138ffd803885136ec045ad2217bb8c3d20028926d28e44f462cb9e6a",
+  "canvas": [
+    3000,
+    1688
+  ],
+  "camera": {
+    "description": "slightly elevated three-quarter bedroom view; bed and nightstand tops and room floor visible; rear wall approximately frontal",
+    "calibration": "qualitative only; no real camera intrinsics or measured 3D coordinates"
+  },
+  "geometry_reference": {
+    "asset_id": "alarm_master",
+    "path": "public/art/v3/_masters/alarm.webp",
+    "sha256": "a6b07ce6e95ed915f2617c6cd6059f2bda01915973e76971a3a21dcf111b0569",
+    "same_camera_and_geometry": "visually preserved with sampled0px anchors; no3D calibration",
+    "technical_review": "art-pipeline-v3/runs/finale_master/20261127T125853274925Z/technical-review-v001.json"
+  },
+  "regions_normalized_approximate": {
+    "window_with_curtains": [
+      0.075,
+      0.01,
+      0.5,
+      0.505
+    ],
+    "shelf_group": [
+      0.578,
+      0.035,
+      0.913,
+      0.306
+    ],
+    "bed": [
+      0.62,
+      0.35,
+      1.0,
+      1.0
+    ],
+    "nightstand": [
+      0.472,
+      0.499,
+      0.653,
+      0.775
+    ],
+    "alarm_clock": [
+      0.528,
+      0.371,
+      0.598,
+      0.532
+    ],
+    "foreground_chair_and_draped_blanket": [
+      0.0,
+      0.633,
+      0.232,
+      1.0
+    ],
+    "quiet_actor_floor": [
+      0.24,
+      0.77,
+      0.63,
+      1.0
+    ]
+  },
+  "regions_accuracy": "Inherited Alarm operator estimates; candidate image authoritative; can operator estimate added.",
+  "sunrise": {
+    "physical_discs": 1,
+    "visible_pink_components": [
+      {
+        "pixels": 120424,
+        "bounds": [
+          515,
+          259,
+          887,
+          669
+        ]
+      },
+      {
+        "pixels": 98271,
+        "bounds": [
+          940,
+          263,
+          1260,
+          659
+        ]
+      }
+    ],
+    "bounds": [
+      515,
+      259,
+      1260,
+      669
+    ],
+    "note": "Large disc naturally occluded by central mullion and sill; larger than initial prompt guide."
+  },
+  "can": {
+    "bounds_operator_estimate": [
+      1490,
+      730,
+      1575,
+      890
+    ],
+    "location": "on nightstand left of blank alarm clock",
+    "appearance": "one empty unbranded ink/paper can with open pull-tab"
+  },
+  "layer_allocation": {
+    "far": "same Alarm wall/window/curtains/floor/baseboard with new sunrise disc; remove all furniture/clock/can, opaque",
+    "back": "two shelves with same books/box; no wall/window, alpha",
+    "mid": "complete bed/nightstand; remove both alarm clock and new can, reconstruct tabletop, alpha",
+    "near": "same left foreground chair-back and draped blanket, alpha",
+    "obj_alarm": "same blank clock at original Alarm coordinates, alpha",
+    "obj_can": "new plain open-tab can only at Finale master coordinates, alpha"
+  },
+  "review_notes": [
+    "Same Alarm room/camera composition visually preserved; window/curtains, shelves, bed/nightstand, foreground chair and clock remain in place.",
+    "Selected mullion/headboard/nightstand/shelf/clock anchors match Alarm at0px; this is sampled evidence, not a pixel-perfect whole-image registration or3D camera calibration.",
+    "One physical flat pink sunrise disc behind the original mullion gives2 visible components; no pink elsewhere. Old dawn-stripe ends now black.",
+    "Disc larger than prompt approximate radius/upper-arc guide; candidate visual result is authoritative if accepted.",
+    "One plain open-tab can added on tabletop left of clock; no lettering/branding. Clock dial blank, central sample6400paper pixels.",
+    "Hatching/local contour details regenerated; runtime actors/camera/parallax/hotspots not tested."
+  ],
+  "runtime_checks": "No actor/camera/parallax/hotspot checks.",
+  "source_game_path": "public/art/v3/_masters/finale.webp",
+  "source_game_sha256": "3e1648bb138ffd803885136ec045ad2217bb8c3d20028926d28e44f462cb9e6a",
+  "approval_record": "art-pipeline-v3/runs/finale_master/20261127T125853274925Z/approval.json",
+  "far_candidate": {
+    "asset_id": "finale_far",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/finale_far/v001.webp",
+    "sha256": "06e401c70f138a98e97668128f9cd865f22f3a27a78d4cf3c7d26781793e1909",
+    "technical_review": "art-pipeline-v3/runs/finale_far/20261127T130310623912Z/technical-review-v001.json",
+    "pink_components": [
+      {
+        "pixels": 120947,
+        "bounds": [
+          509,
+          260,
+          885,
+          669
+        ]
+      },
+      {
+        "pixels": 99747,
+        "bounds": [
+          938,
+          265,
+          1266,
+          660
+        ]
+      }
+    ],
+    "pink_bounds": [
+      509,
+      260,
+      1266,
+      669
+    ],
+    "residuals": [
+      "Same camera/composition visually preserved. Sampled room anchors against Alarm far differ0–2px; hatch/contour details regenerated, no pixel-perfect claim.",
+      "One physical sunrise disc from approved Finale master,2visible pink components behind mullion, no pink elsewhere. Sun contour/size locally varies by several pixels from master; exact bounds recorded.",
+      "Old dawn-stripe ends black, no retained stripe outside disc. Former furniture wall/floor sample regions uniformly paper.",
+      "Full finale layer assembly, runtime camera/actors/parallax/hotspots not tested."
+    ],
+    "source_game_path": "public/art/v3/finale/far.webp",
+    "source_game_sha256": "06e401c70f138a98e97668128f9cd865f22f3a27a78d4cf3c7d26781793e1909",
+    "approval_record": "art-pipeline-v3/runs/finale_far/20261127T130310623912Z/approval.json"
+  },
+  "back_candidate": {
+    "asset_id": "finale_back",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/finale_back/v001.webp",
+    "sha256": "29ebce2734903b7ac541488d434aecdf5de01e565654c988a7035c7bf7ca82d0",
+    "technical_review": "art-pipeline-v3/runs/finale_back/20261127T130705207125Z/technical-review-v001.json",
+    "static_composite": "art-pipeline-v3/candidates/finale_back/composite-v001.png",
+    "visible_bounds": [
+      1739,
+      61,
+      2730,
+      519
+    ],
+    "residuals": [
+      "Sampled shelf/box/book contours differ0–2px from Alarm back; original scale and upper-right placement preserved, hatch/edge details regenerated.",
+      "Paper book/box/board faces and physical black parts opaque; exterior and gaps transparent. Lower hatch sample has individual opaque ink strokes with transparent gaps, no background panel.",
+      "Static far+back composite reviewed; no window/room/bed/clock/can/pink within isolated back layer.",
+      "Full Finale assembly, runtime camera/actors/parallax/hotspots not tested."
+    ],
+    "source_game_path": "public/art/v3/finale/back.webp",
+    "source_game_sha256": "29ebce2734903b7ac541488d434aecdf5de01e565654c988a7035c7bf7ca82d0",
+    "approval_record": "art-pipeline-v3/runs/finale_back/20261127T130705207125Z/approval.json"
+  },
+  "mid_candidate": {
+    "asset_id": "finale_mid",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/finale_mid/v001.webp",
+    "sha256": "6360ce6fff7b985c7b91d7294a7d5b8120fcd87ac0c4ae6b0d6f1d13cf4f1f04",
+    "technical_review": "art-pipeline-v3/runs/finale_mid/20261127T132548679790Z/technical-review-v001.json",
+    "static_composite": "art-pipeline-v3/candidates/finale_mid/composite-v001.png",
+    "visible_bounds": [
+      1364,
+      589,
+      3000,
+      1688
+    ],
+    "residuals": [
+      "Sampled headboard/nightstand/feet/knob/pillow contours differ0–1px from Alarm mid; hatching/contours regenerated, not pixel-identical.",
+      "Physical ink/paper surfaces opaque, actual air under legs transparent, attached sparse cast-shadow strokes retained. No room/shelves/chair/pink.",
+      "Static far+back+mid composite reviewed; near chair and clock/can intentionally absent until separate layers are produced. Runtime actors/camera/parallax/hotspots not tested."
+    ],
+    "source_game_path": "public/art/v3/finale/mid.webp",
+    "source_game_sha256": "6360ce6fff7b985c7b91d7294a7d5b8120fcd87ac0c4ae6b0d6f1d13cf4f1f04",
+    "approval_record": "art-pipeline-v3/runs/finale_mid/20261127T132548679790Z/approval.json"
+  },
+  "near_candidate": {
+    "asset_id": "finale_near",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/finale_near/v001.webp",
+    "sha256": "6c047bb92132d158e4675dc70c5587b67612849d07b979136bd549e47f6a58f0",
+    "technical_review": "art-pipeline-v3/runs/finale_near/20261127T133449823300Z/technical-review-v001.json",
+    "static_composite": "art-pipeline-v3/candidates/finale_near/composite-v001.png",
+    "visible_bounds": [
+      0,
+      1074,
+      689,
+      1688
+    ],
+    "residuals": [
+      "Sampled rail/blanket contours differ1–4px from Alarm near; overall shared framing preserved, hatching and local edges regenerated.",
+      "Actual chair wood and ink/paper blanket folds opaque; genuine exposed gaps between chair spindles transparent, confirmed in far/back/mid/near static composite.",
+      "No room/window/pink/bed/nightstand/clock/can in isolated near layer. Clock/can intentionally absent in static scene until separate object layers.",
+      "Runtime actors/camera/parallax/hotspots not tested."
+    ],
+    "source_game_path": "public/art/v3/finale/near.webp",
+    "source_game_sha256": "6c047bb92132d158e4675dc70c5587b67612849d07b979136bd549e47f6a58f0",
+    "approval_record": "art-pipeline-v3/runs/finale_near/20261127T133449823300Z/approval.json"
+  },
+  "obj_alarm_candidate": {
+    "asset_id": "finale_obj_alarm",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/finale_obj_alarm/v002.webp",
+    "sha256": "87274d6894c8c58a9fd208c1a185e987d2e2340b7bdeade2bacc514478aa81f8",
+    "technical_review": "art-pipeline-v3/runs/finale_obj_alarm/20261127T134332088797Z/technical-review-v002.json",
+    "static_composite": "art-pipeline-v3/candidates/finale_obj_alarm/composite-v002.png",
+    "visible_bounds": [
+      1579,
+      623,
+      1793,
+      893
+    ],
+    "residuals": [
+      "Sampled handle/body/feet contours differ0–3px against Alarm clock object; hatching/local geometry regenerated, not pixel-identical.",
+      "Static far/back/mid/near/clock composite reviewed; feet rest on reconstructed tabletop. New can intentionally absent until separate object layer. Runtime actors/camera/parallax/hotspots not tested."
+    ],
+    "source_game_path": "public/art/v3/finale/obj_alarm.webp",
+    "source_game_sha256": "87274d6894c8c58a9fd208c1a185e987d2e2340b7bdeade2bacc514478aa81f8",
+    "approval_record": "art-pipeline-v3/runs/finale_obj_alarm/20261127T134332088797Z/approval.json"
+  },
+  "obj_can_candidate": {
+    "asset_id": "finale_obj_can",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/finale_obj_can/v003.webp",
+    "sha256": "4d644d194cdb35f9d6546ead45ebbc9776ca877d0f1f28172edf0a15ad2f8e0d",
+    "technical_review": "art-pipeline-v3/runs/finale_obj_can/20261127T135529878348Z/technical-review-v003.json",
+    "static_composite": "art-pipeline-v3/candidates/finale_obj_can/composite-v003.png",
+    "visible_bounds": [
+      1493,
+      730,
+      1568,
+      893
+    ],
+    "known_issues": [
+      {
+        "id": "raised_tab_opening_not_transparent",
+        "severity": "minor_visual_deviation",
+        "status": "accepted_by_user_with_disclosed_issue",
+        "description": "Tiny opening inside raised pull-tab rendered with ink/paper fill instead of transparent air, despite3built-in attempts; clearly disclosed to user. Cylinder/lid/base opacity and true exterior alpha pass.",
+        "desired_transparent_roi": [
+          1532,
+          735,
+          1537,
+          740
+        ],
+        "observed_alpha_values": [
+          255
+        ],
+        "approval_record": "art-pipeline-v3/runs/finale_obj_can/20261127T135529878348Z/approval.json"
+      }
+    ],
+    "residuals": [
+      "Selected tab/body/base ink anchors differ0–1px from approved Finale master; master lower ink includes contact shadow, so comparison is not a precise physical-rim measurement. Hatching/local contours regenerated.",
+      "4000pixel cylinder core fully opaque, exterior transparent; raised tab opening remains filled and needs explicit visual acceptance or revision decision.",
+      "Full static far/back/mid/near/clock/can composite reviewed; can stands on restored tabletop. Runtime actors/camera/parallax/hotspots not tested."
+    ],
+    "source_game_path": "public/art/v3/finale/obj_can.webp",
+    "source_game_sha256": "4d644d194cdb35f9d6546ead45ebbc9776ca877d0f1f28172edf0a15ad2f8e0d",
+    "approval_record": "art-pipeline-v3/runs/finale_obj_can/20261127T135529878348Z/approval.json"
+  }
+}

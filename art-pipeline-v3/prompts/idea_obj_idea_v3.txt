@@ -1,0 +1,7 @@
+Create ONLY a standalone small PINK LIGHTBULB IDEA SYMBOL on true alpha transparency. The attached kitchen is a PLACEMENT REFERENCE ONLY, not a background to keep or edit. DO NOT COPY ANY KITCHEN PIXELS. Do not make the kitchen transparent by removing white: DELETE ALL its black outlines, phone, pink screen, furniture, hatching, room and every other source pixel too. Only the NEW lamp symbol may remain visible.
+
+Full output 3000x1688 landscape canvas, same 16:9 proportions as reference, no trimming of empty alpha margins. Place one small symbol inside scene coordinates x1100-1430,y810-1050, center about (1265,930). EVERYTHING outside that small symbol is completely empty alpha. Most of the canvas is intentionally blank transparency. No visible pixels at all on the right half or outer margins. Do not center/enlarge it into a full-frame icon.
+
+Symbol: rounded flat spot-pink bulb body, short black base, bold irregular black outer contour, and five short radial pink rays PHYSICALLY JOINED to the main pink body around its crown (one connected pink silhouette). Minimal original linocut style, no internal filament, white face, letters, numbers, punctuation, floating dots or detached ray fragments. Only black #0C0C0C and pink #FF4FB8, flat solid fills. No gray, gradient, glow, blur, texture or shadow.
+
+ONE IMAGE: just this single small bulb/burst overlay in its specified scene location, with genuine alpha everywhere else. No reference-room outlines, no phone, no opaque white rectangle and no checkerboard pattern.

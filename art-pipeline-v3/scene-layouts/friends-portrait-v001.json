@@ -1,0 +1,252 @@
+{
+  "scene_id": "friends",
+  "variant": "portrait",
+  "status": "approved_visual",
+  "approval_scope": "Master and three layers accepted; portrait runtime not verified.",
+  "source_asset": "friends_p_master",
+  "source_game_path": "public/art/v3/_masters/friends_p.webp",
+  "source_sha256": "611784a18e4827e0e01ed273fd8aa8799d2214262f2199a605a87912f475b7a1",
+  "approval_record": "art-pipeline-v3/runs/friends_p_master/20261130T135557228933Z/approval.json",
+  "canvas": [
+    1200,
+    1800
+  ],
+  "group_preview": {
+    "source_sha256": "3db9368061330e28f005c464ef84378840794cceedfa887855ded2bd78b22a88",
+    "source_size": [
+      1200,
+      1800
+    ],
+    "phone_crop": [
+      184,
+      0,
+      1016,
+      1800
+    ],
+    "phone_size": [
+      390,
+      844
+    ],
+    "visible_actor_height": 612,
+    "visible_actor_fraction": 0.34,
+    "actors": [
+      {
+        "id": "gosha",
+        "source": "public/art/v3/gosha/pose.webp",
+        "source_sha256": "bef9141f3c873a91ea6bfcbb7f475bb16a0f8c2ca97a9db9ce4c93e34df865a3",
+        "source_alpha_bbox": [
+          72,
+          24,
+          876,
+          2016
+        ],
+        "display_size": [
+          247,
+          612
+        ],
+        "origin": [
+          242,
+          828
+        ],
+        "center_x": 365,
+        "visible_feet_y": 1440
+      },
+      {
+        "id": "dima",
+        "source": "public/art/v3/dima/pose.webp",
+        "source_sha256": "554e020a89d964138a2ccbdd998f39dcf9902a788e912384ad31354ec3ae6539",
+        "source_alpha_bbox": [
+          199,
+          100,
+          796,
+          1968
+        ],
+        "display_size": [
+          196,
+          612
+        ],
+        "origin": [
+          512,
+          828
+        ],
+        "center_x": 610,
+        "visible_feet_y": 1440
+      },
+      {
+        "id": "sanya",
+        "source": "public/art/v3/sanya/pose.webp",
+        "source_sha256": "11872917a34983517e226c79c76620a84be4f7fddd8f9d52f1d38740e6f18a1d",
+        "source_alpha_bbox": [
+          108,
+          20,
+          782,
+          2045
+        ],
+        "display_size": [
+          204,
+          612
+        ],
+        "origin": [
+          740,
+          828
+        ],
+        "center_x": 842,
+        "visible_feet_y": 1440
+      }
+    ],
+    "feet_y": 1440,
+    "scope": "Static composition only; game camera/parallax not verified.",
+    "source": "composite.webp"
+  },
+  "zones_normalized": {
+    "header": [
+      0,
+      0,
+      1,
+      0.12
+    ],
+    "actor_floor": [
+      0,
+      0.62,
+      1,
+      0.8
+    ],
+    "dialogue": [
+      0.2,
+      0.8,
+      0.8,
+      1
+    ],
+    "central60": [
+      0.2,
+      0,
+      0.8,
+      1
+    ]
+  },
+  "anim_boxes": {
+    "friends_laundry": [
+      0.44166666666666665,
+      0.34055555555555556,
+      0.6016666666666667,
+      0.42388888888888887
+    ]
+  },
+  "anim_box_format": "[x0,y0,x1,y1] normalized full sprite frame, not tight cloth alpha bounds",
+  "animation_calibration": {
+    "source": "public/art/v3/friends/anim_laundry.webp",
+    "source_sha256": "05170af18e7b396ba3d983f7e3d0c9f264f613de189734715328456024e7bf07",
+    "sheet_size": [
+      600,
+      544
+    ],
+    "grid": [
+      2,
+      2
+    ],
+    "frame_size": [
+      300,
+      272
+    ],
+    "count": 4,
+    "poster": 0,
+    "fps": 4,
+    "ping_pong": true,
+    "destination_pixels": [
+      530,
+      613,
+      722,
+      763
+    ],
+    "static_replacement_box_pixels": [
+      558,
+      625,
+      706,
+      752
+    ],
+    "replacement_requirement": "Before overlaying animation, clear only this static towel+peg rectangle from mid alpha; draw accepted sheet within anim_box. Keep original mid for reduced-motion static fallback. Never overlay on uncleared static cloth.",
+    "poster_pink_source_bounds": [
+      51,
+      67,
+      265,
+      239
+    ],
+    "method": "Existing accepted sprite mapped to portrait towel dimensions using frame box; sheet bytes unchanged. Static phone frame proofs and GIF demonstrate placement only."
+  },
+  "candidate_review": "art-pipeline-v3/candidates/mobile_portrait/friends/layers-review-v002/index.html",
+  "candidate_layers": {
+    "friends_p_far": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "opaque",
+      "binary_alpha": true,
+      "sha256": "1038aef1bbbec847797da7a479066300ee559de466cc23cf3579f6fea07a4112",
+      "visible_bounds": [
+        0,
+        0,
+        1200,
+        1800
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "group_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/friends/layers-review-v002/technical-review.json"
+    },
+    "friends_p_mid": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "0830431a715a429b70fb50e783ce0c6c5df4825081439f513fcec3f85ee4e514",
+      "visible_bounds": [
+        9,
+        205,
+        1200,
+        1120
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "pink_component_count": 1,
+      "pink_pixels": 11867,
+      "static_layout": "passed",
+      "group_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/friends/layers-review-v002/technical-review.json"
+    },
+    "friends_p_near": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "6f06542f18bfb483441c233e09cce7ab96b520a79460ec13d5150724b7c2aed4",
+      "visible_bounds": [
+        0,
+        179,
+        1200,
+        1800
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "group_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/friends/layers-review-v002/technical-review.json"
+    }
+  },
+  "browser_verified": false,
+  "runtime_connected": false,
+  "static_review": "art-pipeline-v3/candidates/mobile_portrait/friends/layers-review-v002/technical-review.json",
+  "layer_acceptance": {
+    "record": "art-pipeline-v3/runs/mobile_portrait_friends_publication/v001/approval.json",
+    "accepted_at": "2026-11-30T20:04:05.336528+00:00",
+    "scope": "Art only"
+  }
+}

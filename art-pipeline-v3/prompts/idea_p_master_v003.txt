@@ -1,0 +1,23 @@
+Use case: illustration-story. PORTRAIT IDEA kitchen master, target1200x1800 2:3, opaque, no characters/text. Image1 is the approved LANDSCAPE IDEA kitchen, the ONLY reference: keep the same kitchen/stove/kettle/window/table/coldcup/phone/chair and linocut style. Re-compose for a phone. USE THE FOLLOWING RELATIVE CANVAS PERCENTAGES AS THE PRIMARY LAYOUT; do not treat them as native output-pixel coordinates.
+
+STRICT SAFE ZONES:
+- Top0–12%height is calm paperwall/ceiling.
+- Clear actorfloor starts at62%height and continues tobottom. Middleactor corridor x28–55%width below62%height must be openfloor, no furniture/shadowmass.
+- ALL TABLELEGS END by74%height, six percent ABOVE the hero feetline80%. No furniture at all within central x20–80%,y80–100%. Bottom20%is calm floor with only a few thin floorboard seams, no densehatching.
+- Main narrative and BOTH clickable pinkobjects live in central60% x20–80%width.
+
+IDEA STAMP — TOP PRIORITY: one SMALL floating comic ideabulb above future hero. Entire silhouette including blackbase stays inside x35–47%width and y16–25%height. Approxcenter x41%,y20%; totalheight only8%canvas. Its BLACK BASE must end ABOVE25%height; the future hero hair starts around31%height. Keep a CLEAR WALL GAP between symbol and future hair. Do NOT draw hero, do NOT draw a giant stamp reaching30–35%height. Stamp = one connected flatpink roundbulbcrown with FIVE short outwardteeth joined by widepinkbridges, taperedneck and attachedshortblackbase, blackoutsidecontour. No detachedrays/filament/face/letters or realhanginglamp. This portrait-spec symbol intentionally supplements the landscape reference.
+
+FURNITURE IN MIDDLE DISTANCE, not a giant foregroundtable:
+- Small LEFT cabinets/sink/stove, complete lowergroup mostlyx0–26%width and y40–60%height. Lower cabinet/stove feet stop at60%height, before actorfloor starts62%. Kettle readable atx21–29%,y40–48%, on the stove with archedhandle/spout. Upper cabinet belowquiet12%header. No labels/digits or steam.
+- Courtyard window upperRIGHT, aroundx55–90%,y16–40%, familiarframe/sill and sparseblack/paper courtyardtree/building. No bedroomprops/posters. Keep stamp on blankwallLEFT ofwindow, not attached to it.
+- COMPACT righttable behind the standinghero, leftedge no fartherLEFT thanx60%width. Tabletop aroundy51–61%, tablelegs endbyy74%, NEVERbelow78%orinto bottom20%dialogue. Smaller/shorter perspectival table is preferred to blocking the actorfloor. Same simple shape/material as reference.
+- PHONE face-up on LEFTpart oftabletop: entire blackbody andpinkscreen withinx62–77%width,y54–61%height. Fullphone stays LEFT of80%width; preserve its diagonalview/blackbezel and ONE flatpinkblankdisplay, no icons/digits/text/statusbar/notchdetails/reflections. Phone fullyvisible in20%sidecrop, not rightedge.
+- ONE COLD plaincup separately behind/RIGHT ofphone, aroundx79–86%,y49–56%, base on tabletop, no overlap/steam/label.
+- Near chair only at farLEFTedge, entire silhouette withinx0–15%, no centralrail/tableedge. Naturalleftcrop; no otherforegroundclutter.
+
+Future hero (not drawn): centeredaroundx42%width, height50%canvas, visiblefeet at80%height. Keep x28–55%width,y31–80%height as clear as possible, and especially the floor below62%. The idea symbol ends25%height, safely ABOVE futurehair31%. Cupboard/stove is left andtable is right. Coherent slightly elevated threequarterroomperspective, room floor continuous tobottom; no floatingfurniture or whitecutoutpatches.
+
+Exactly TWO pinkobjects: phone blankdisplay and one connectedideastamp. All room/cup/kettle/furniture monochrome. No bedroom/alarm/can, no additionalcups/food/props. Separate groups for future far(room/window/floor), mid(kitchencabinets/stove/kettle+table/coldcup), near(leftchair), obj_phone andobj_idea. Draw ONE complete master now.
+
+Original black-and-white linocut / woodcut ink illustration. Only ink #0C0C0C, paper #F4F3EE andpink #FF4FB8, flatfills, sparseparallelhatching in twodensities, boldirregularcontours. No gray, gradients, blur, airbrush, noise, text, letters, digits, signature, watermark, borders/panels, people or animals.

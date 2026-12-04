@@ -1,0 +1,5 @@
+Use case: precise-object-edit. Input image 1 is the approved FRIENDS master and the ONLY reference. Derive its opaque far underpainting at exactly the same full canvas, 3000x1688 landscape.
+
+This layer contains ONLY the continuous PAPER COLOR #F4F3EE across the entire frame: it is the plain midday sky plus empty courtyard ground beneath all other layers. Sky and ground have identical paper color in this graphic style. A completely uniform paper-colored frame is the intended finished far layer, NOT a placeholder.
+
+Remove ALL black and pink marks and all objects: no apartment facades, roofs, windows, archway, bench, tree, laundry line/posts/pegs/cloth, upper branches, left twig, car, shadows, paving, curbs, ground seams, horizon or linework. All architectural paving marks will be preserved in the separate back layer, not here. Do not invent a dividing horizon, gradients, shadows, texture/noise, frame, border, symbol, text or any other element. No gray, green or transparency. Flat solid PAPER #F4F3EE fills every pixel edge to edge. Generate ONE image only.

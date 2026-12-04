@@ -1,0 +1,5 @@
+EDIT the reference without changing canvas aspect or relative object coordinates. Output2:3 portrait1024x1536 or1200x1800, never taller/narrower.
+
+Image1 is approved PORTRAIT CRYPTO master and ONLY reference. Derive fully OPAQUE FAR on same fullcanvas and exact coordinates. Keep black walls/floor and small closed rear-right cabinet with all visible architectural seams. Remove whole desk/legs/cans/chair/monitor/stand and near bed/blanket. Reconstruct hidden black room/floor completely, no ghost outlines, leftover paper furniture strokes or pink pixels. Preserve sparse room perspective. Calm lower center. No alpha/green holes.
+
+Original NEGATIVE linocut/woodcut style matching the master. Only ink #0C0C0C, paper #F4F3EE, spot pink #FF4FB8. Solid flatfills and crisp paper hatching on black material, no gray, gradients, glow, blur, noise, people, animals, text, letters, digits, logos, signature, watermark, labels, borders or panels. Same full1200x1800 portrait2:3 canvas; native1024x1536 is acceptable. No crop/zoom/recenter or aspect change.

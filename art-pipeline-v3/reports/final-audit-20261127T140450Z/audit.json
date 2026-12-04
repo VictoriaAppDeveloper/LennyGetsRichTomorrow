@@ -1,0 +1,68 @@
+{
+  "completed_at": "2026-11-27T14:10:36.048048+00:00",
+  "asset_production": "59/59 ready; user approvals recorded",
+  "ready_assets": 59,
+  "runtime_registry_assets": 52,
+  "masters": 7,
+  "strict_validation": {
+    "exit_code": 0,
+    "valid": 59,
+    "log": "asset-validation.log"
+  },
+  "pipeline_tests": {
+    "exit_code": 0,
+    "passed": 12,
+    "log": "pipeline-tests.log"
+  },
+  "runtime_configuration_checks": {
+    "exit_code": 0,
+    "passed": 8,
+    "log": "runtime-smoke.log",
+    "scope": "configuration/URLs/approval gate/legacy path only; not browser/GPU"
+  },
+  "build": {
+    "exit_code": 0,
+    "includes": "vue-tsc type-check and Vite build plus art sync",
+    "log": "build-after-object-integration.log",
+    "warning": "Existing large Three.js Stage chunk warning; final544.70kB/gzip137.28kB versus baseline544.67/gzip137.27."
+  },
+  "approved_images_unchanged": 59,
+  "changed_images": [],
+  "registry_matches_all_accepted_nonmasters": true,
+  "all_exported_urls_exist": true,
+  "all_images_copied_to_dist": true,
+  "static_object_integration": {
+    "files": [
+      "src/engine/art.ts",
+      "src/engine/rigs.ts",
+      "src/engine/placeholders.ts"
+    ],
+    "behavior": "Accepted ordinary obj_* layers inserted after mid with identical depth/zoom/z, before near/fore; missing object fallback transparent.",
+    "included": [
+      "alarm_obj_alarm",
+      "idea_obj_phone",
+      "strategy_obj_napkin",
+      "crypto_obj_monitor",
+      "finale_obj_alarm",
+      "finale_obj_can"
+    ],
+    "narrative_symbol_deferred": "idea_obj_idea"
+  },
+  "known_accepted_art_issue": {
+    "asset": "finale_obj_can",
+    "issue": "Tiny raised-tab opening rendered as ink/paper fill instead of alpha; accepted after explicit disclosure, not fixed."
+  },
+  "remaining": [
+    "Wire story trigger for idea_obj_idea.",
+    "Wire clicks/hotspots and camera transitions to dive close-ups; existing widgets remain.",
+    "Browser/GPU check of actors/camera/parallax/objects/transitions: not run, prior localhost access blocked by url-guard; no workaround attempted."
+  ],
+  "other_limits": [
+    "No frontend lint/test command configured; pipeline tests, runtime configuration smoke, strict asset validation and type/build checks performed.",
+    "Git metadata unavailable in this workspace; no branch/commit created."
+  ],
+  "sources_checked": [
+    "https://github.com/mrdoob/three.js/blob/r187/src/core/Object3D.js",
+    "https://github.com/microsoft/TypeScript/wiki/Using-the-Compiler-API"
+  ]
+}

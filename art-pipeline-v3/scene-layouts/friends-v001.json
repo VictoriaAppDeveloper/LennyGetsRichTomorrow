@@ -1,0 +1,209 @@
+{
+  "scene_id": "friends",
+  "status": "approved_visual",
+  "source_asset": "friends_master",
+  "source_candidate": "art-pipeline-v3/candidates/friends_master/v001.webp",
+  "source_sha256": "64cf56a14efcf9f2d7392707fa218cebc7a8a0f6ac9f04c939fabe27e58802f4",
+  "canvas": [
+    3000,
+    1688
+  ],
+  "camera": {
+    "description": "slightly elevated courtyard view; apartment facades enclosing the rear, passage arch left of center, bench left, leafless tree right",
+    "calibration": "qualitative only; no measured 3D camera calibration"
+  },
+  "regions_normalized_approximate": {
+    "rear_apartment_facades": [
+      0,
+      0.1,
+      1,
+      0.76
+    ],
+    "archway": [
+      0.37,
+      0.45,
+      0.495,
+      0.695
+    ],
+    "bench": [
+      0.094,
+      0.657,
+      0.284,
+      0.849
+    ],
+    "bare_tree": [
+      0.61,
+      0.027,
+      1,
+      0.777
+    ],
+    "laundry_line_with_posts": [
+      0.338,
+      0.336,
+      0.721,
+      0.732
+    ],
+    "upper_near_branches": [
+      0,
+      0,
+      0.675,
+      0.216
+    ],
+    "lower_right_car_corner": [
+      0.755,
+      0.718,
+      1,
+      1
+    ],
+    "separate_left_fore_twig": [
+      0,
+      0.173,
+      0.079,
+      1
+    ],
+    "quiet_actor_ground": [
+      0.3,
+      0.75,
+      0.69,
+      0.98
+    ]
+  },
+  "regions_accuracy": "Operator estimates for layer planning. Source image is authoritative; only pink cloth bounds are measured from the processed pixel mask.",
+  "pink_cloth": {
+    "pixel_bounds": [
+      1556,
+      680,
+      1764,
+      848
+    ],
+    "pink_components": 1,
+    "pink_pixels": 31381,
+    "content": "flat pink cloth/towel, no print or internal marks noticed",
+    "safe_area_pixels": [
+      300,
+      169,
+      2700,
+      1519
+    ],
+    "inside_safe_area": true
+  },
+  "layer_allocation": {
+    "far": "continuous opaque sky and courtyard ground, including ground reconstructed behind bench/tree/car/posts; no objects, buildings or their contact shadows",
+    "back": "rear and side apartment buildings, roof/chimneys/windows/downpipes, passage arch and visible inner passage; alpha outside buildings; preserve arch perspective",
+    "mid": "bench and its contact shadow, bare right courtyard tree and its contact shadow, laundry line with both posts/pegs and the single pink cloth; alpha; no upper near branches or left fore twig",
+    "near": "upper framing branches and lower-right cropped car corner only; alpha; no duplication of middle-ground tree or left fore twig",
+    "fore": "separate thin vertical twig along extreme left edge only, alpha; exclude large upper-left near branch"
+  },
+  "review_notes": [
+    "Bench left edge is approximately x282, about 18px outside nominal x300 safe margin; principal arch, pink cloth and tree trunk remain inside. Keep complete bench on full canvas.",
+    "Tree crown and foreground framing naturally bleed at edges.",
+    "Separate left twig begins below upper branch; keep them in different layers despite nearby silhouettes.",
+    "Current cloth is the sole pink component. Derived mid must retain exactly this placement."
+  ],
+  "runtime_checks": "No live characters, parallax, camera motion or transitions tested.",
+  "source_game_path": "public/art/v3/_masters/friends.webp",
+  "source_game_sha256": "64cf56a14efcf9f2d7392707fa218cebc7a8a0f6ac9f04c939fabe27e58802f4",
+  "approval_record": "art-pipeline-v3/runs/friends_master/20261126T173431081819Z/approval.json",
+  "derivation_clarifications": [
+    {
+      "asset": "friends_far",
+      "decision": "Uniform paper sky and ground only; no paving marks.",
+      "reason": "First far attempt shifted pavement lines about 56px. Keep all architecture-adjacent paving marks in back at master coordinates to prevent duplication.",
+      "master_image_changed": false
+    }
+  ],
+  "back_candidate": {
+    "asset_id": "friends_back",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/friends_back/v002.webp",
+    "sha256": "76bdee43f00f244b1045c99059545e6afcb042af628f86532eac2e982a147e1b",
+    "technical_review": "art-pipeline-v3/runs/friends_back/20261126T175010268010Z/technical-review-v002.json",
+    "static_composite": "art-pipeline-v3/candidates/friends_back/composite-v002.png",
+    "allocation": "Architecture, arch inner wall/window and narrow paving along facades; no courtyard objects or their shadows.",
+    "residuals": [
+      "Sampled roof/arch/base/paving edges differ by approximately 1-3px; not a pixel-perfect extraction.",
+      "Full canvas preserved, but visible architecture begins at x7 on left and ends at x2998 on right: thin transparent edge margins; left margin about 7px.",
+      "Formerly occluded roof/wall/paving reconstructed qualitatively."
+    ],
+    "source_game_path": "public/art/v3/friends/back.webp",
+    "source_game_sha256": "76bdee43f00f244b1045c99059545e6afcb042af628f86532eac2e982a147e1b",
+    "approval_record": "art-pipeline-v3/runs/friends_back/20261126T175010268010Z/approval.json"
+  },
+  "mid_candidate": {
+    "asset_id": "friends_mid",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/friends_mid/v001.webp",
+    "sha256": "8099ff20112b972411a48432bd7468c946557ccf6aacb356c275c7852a5a962f",
+    "technical_review": "art-pipeline-v3/runs/friends_mid/20261126T175349994974Z/technical-review-v001.json",
+    "static_composite": "art-pipeline-v3/candidates/friends_mid/composite-v001.png",
+    "pink_main_bounds": [
+      1555,
+      681,
+      1765,
+      852
+    ],
+    "residual_pink_edge_pixels": 39,
+    "residuals": [
+      "Cloth main bounds differ from master by [-1,+1,+1,+4] px.",
+      "39 isolated pink edge pixels around cloth; requires visual user decision.",
+      "Generated ink/hatching and reconstructed bench details differ from master; not pixel-exact."
+    ],
+    "source_game_path": "public/art/v3/friends/mid.webp",
+    "source_game_sha256": "8099ff20112b972411a48432bd7468c946557ccf6aacb356c275c7852a5a962f",
+    "approval_record": "art-pipeline-v3/runs/friends_mid/20261126T175349994974Z/approval.json"
+  },
+  "near_candidate": {
+    "asset_id": "friends_near",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/friends_near/v001.webp",
+    "sha256": "7775f3e7b7e1c0e6fc7b5b69c27ea9bc2b0798566459ee1c13d8b2038ab211c7",
+    "technical_review": "art-pipeline-v3/runs/friends_near/20261126T175803009051Z/technical-review-v001.json",
+    "static_composite": "art-pipeline-v3/candidates/friends_near/composite-v001.png",
+    "branch_bounds": [
+      0,
+      0,
+      2016,
+      363
+    ],
+    "car_bounds": [
+      2277,
+      1209,
+      3000,
+      1688
+    ],
+    "residuals": [
+      "Generated contours, car hatching and small branch bark highlights vary from master; not pixel-exact."
+    ],
+    "source_game_path": "public/art/v3/friends/near.webp",
+    "source_game_sha256": "7775f3e7b7e1c0e6fc7b5b69c27ea9bc2b0798566459ee1c13d8b2038ab211c7",
+    "approval_record": "art-pipeline-v3/runs/friends_near/20261126T175803009051Z/approval.json"
+  },
+  "fore_candidate": {
+    "asset_id": "friends_fore",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/friends_fore/v001.webp",
+    "sha256": "4e971daffd6a07611cd4a324a165db478f58978fa8f395b9de91b2762bd2ba95",
+    "technical_review": "art-pipeline-v3/runs/friends_fore/20261126T180112673756Z/technical-review-v001.json",
+    "visible_bounds": [
+      0,
+      292,
+      287,
+      1688
+    ],
+    "residuals": [
+      "Twig contour and small bark highlights are regenerated; not pixel-identical.",
+      "Lowest shadow hatching is shorter/sparser than master, ending at x287."
+    ],
+    "source_game_path": "public/art/v3/friends/fore.webp",
+    "source_game_sha256": "4e971daffd6a07611cd4a324a165db478f58978fa8f395b9de91b2762bd2ba95",
+    "approval_record": "art-pipeline-v3/runs/friends_fore/20261126T180112673756Z/approval.json"
+  },
+  "full_scene_composite": {
+    "status": "approved_visual",
+    "path": "art-pipeline-v3/candidates/friends_fore/composite-v001.png",
+    "review": "art-pipeline-v3/runs/friends_fore/20261126T180112673756Z/scene-composite-review-v001.json",
+    "runtime_verified": false,
+    "approval_record": "art-pipeline-v3/runs/friends_fore/20261126T180112673756Z/scene-composite-approval-v001.json",
+    "approved_at": "2026-11-26T18:27:37.579235+00:00"
+  }
+}

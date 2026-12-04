@@ -1,0 +1,18 @@
+Use case: background-extraction. Image1 is the approved PORTRAIT COVER master, the ONLY reference. TRACE the original roof-fixture silhouettes on the same full1200x1800 canvas. Output one transparent layer, no crop/zoom/recentering. This is extraction of the existing shapes, not design of new larger cylindrical chimneys.
+
+KEEP ALL NINE FIXTURE GROUPS, disconnected and in their actual original positions:
+1. Tiny farLEFT roofpipe centeredx59, topcap aroundy818, ending at its existing roof aroundy845; no larger base.
+2. SmallLEFT TVaerial: crossbars aroundx137..205,y755..792, mast ends at original roof aroundy815. Do NOT extend mast belowy820.
+3. Narrow capped pipe aroundx273, original extent approximately[x266..280,y842..880].
+4. VERY SMALL roofcap aroundx398, original extent approximately[x391..405,y926..938]. This tiny T-shaped cap MUST NOT BE OMITTED.
+5. Tiny pipe aroundx482, approximately[x477..488,y938..964]. Keep its cap only about11pxwide, not25px.
+6. Tiny pipe aroundx582, approximately[x577..588,y985..1002]. Keep its cap about11pxwide, not25px.
+7. Small pipe aroundx696, approximately[x689..704,y903..923].
+8. Capped stack aroundx750, approximately[x740..761,y888..915]. Do not enlarge or move it to the ventilationbox.
+9. Large RIGHT ventilationgroup and its tall TVaerial, exactly as master: ventbox roughlyx810..1165,y908..1120; mainchimneycap nearx922,y775, secondcappedpipe beside it; rightaerial crossbars roughlyx978..1171,y611..740 and mast down to originalboxroof. Preserve original paperfront, darkslats, hatchedside and all original supports.
+
+The boxes above are alignment guides only; preserve actual irregular master contours. Keep every visible pipe/aerial pixel at original scale, shape, location and lineweight. DO NOT reconstruct/extend fixture bases below their ORIGINAL visible roofcontact: no extra longpipes, thickstems, pedestals, collars, shadows or attachmentpatches. Every small pipe is a SIMPLE original inkshape, not an enlarged illustrative icon. Keep thin blackaerial lines truly opaque.
+
+REMOVE every apartmentfacade/window/roofplane, sky, sun, floor, nearparapets and unrelatedshadow. No blackroofslabs or whitebackground rectangles around the littlefixtures. Real alpha between all fixturegroups and antenna bars. Physical ventbox/chimney ink/paper surfaces remain opaque; no falseholes. No pink/green, drawncheckerboard, fullcanvaswhitebackdrop or smoke. Heroarea and dialoguearea remain emptyalpha.
+
+Original black-and-white linocut / woodcut ink illustration. Only ink #0C0C0C and paper #F4F3EE. Flat fills, sparseparallelhatching, bold irregularcontours matching the master. No gray, gradients, blur, noise, characters, text, letters, digits, signature, watermark, labels or borders. ONE full2:3 portraitimage only.

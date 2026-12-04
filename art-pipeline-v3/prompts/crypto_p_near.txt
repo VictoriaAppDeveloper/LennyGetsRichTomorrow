@@ -1,0 +1,5 @@
+EDIT the reference without changing canvas aspect or relative object coordinates. Output2:3 portrait1024x1536 or1200x1800, never taller/narrower.
+
+Image1 is approved PORTRAIT CRYPTO master and ONLY reference. Extract ONLY tiny extreme lower-right bed/blanket corner at exact original coordinates/size/crop. Retain solid opaque BLACK blanket/material with paperfold hatching, not just white contours. Truealpha outside physical material and in genuine gaps. Central60%x240..960 entirelytransparent. Remove walls/floor/desk/chair/cans/cabinet/monitor and unrelatedshadows. No pink or enlarged/new bed.
+
+Original NEGATIVE linocut/woodcut style matching the master. Only ink #0C0C0C, paper #F4F3EE, spot pink #FF4FB8. Solid flatfills and crisp paper hatching on black material, no gray, gradients, glow, blur, noise, people, animals, text, letters, digits, logos, signature, watermark, labels, borders or panels. Same full1200x1800 portrait2:3 canvas; native1024x1536 is acceptable. No crop/zoom/recenter or aspect change.
