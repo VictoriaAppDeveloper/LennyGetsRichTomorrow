@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers (Workers Builds): отдаём собранную статику из dist/, Worker-кода нет.
+  "name": "lenny-gets-rich-tomorrow",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist"
+  },
+  // Блок обязателен для `wrangler preview` (не-production ветки), может быть пустым.
+  "previews": {}
+}
