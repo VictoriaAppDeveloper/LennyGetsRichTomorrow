@@ -1,0 +1,94 @@
+{
+  "lyokha": {
+    "posePeriod": 8.2,
+    "face": {
+      "url": "/art/v3/lyokha/face_anim.webp",
+      "box": [
+        0.400390625,
+        0.8095703125,
+        0.3125,
+        0.15625
+      ],
+      "grid": [
+        4,
+        3
+      ],
+      "cellSize": [
+        320,
+        320
+      ],
+      "posterMouth": 4
+    },
+    "poseB": "/art/v3/lyokha/pose_b.webp",
+    "poseGesture": "/art/v3/lyokha/pose_gesture.webp"
+  },
+  "gosha": {
+    "posePeriod": 6.8,
+    "face": {
+      "url": "/art/v3/gosha/face_anim.webp",
+      "box": [
+        0.3818359375,
+        0.80615234375,
+        0.3125,
+        0.15625
+      ],
+      "grid": [
+        4,
+        3
+      ],
+      "cellSize": [
+        320,
+        320
+      ],
+      "posterMouth": -1
+    },
+    "poseB": "/art/v3/gosha/pose_b.webp",
+    "poseGesture": "/art/v3/gosha/pose_gesture.webp"
+  },
+  "dima": {
+    "posePeriod": 9.4,
+    "face": {
+      "url": "/art/v3/dima/face_anim.webp",
+      "box": [
+        0.380859375,
+        0.77978515625,
+        0.3125,
+        0.15625
+      ],
+      "grid": [
+        4,
+        3
+      ],
+      "cellSize": [
+        320,
+        320
+      ],
+      "posterMouth": 4
+    },
+    "poseB": "/art/v3/dima/pose_b.webp",
+    "poseGesture": "/art/v3/dima/pose_gesture.webp"
+  },
+  "sanya": {
+    "posePeriod": 7.6,
+    "face": {
+      "url": "/art/v3/sanya/face_anim.webp",
+      "box": [
+        0.365234375,
+        0.8232421875,
+        0.3125,
+        0.15625
+      ],
+      "grid": [
+        4,
+        3
+      ],
+      "cellSize": [
+        320,
+        320
+      ],
+      "posterMouth": 4
+    },
+    "poseB": "/art/v3/sanya/pose_b.webp",
+    "poseGesture": "/art/v3/sanya/pose_gesture.webp"
+  }
+}
