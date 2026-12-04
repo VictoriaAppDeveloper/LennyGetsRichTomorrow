@@ -1,0 +1,49 @@
+{
+  "status": "blocked_before_application_load",
+  "requested_check": "Character face atlases, pose B transitions and reduced motion in Playwright",
+  "playwright_available": true,
+  "attempts": [
+    {
+      "operation": "browser_tabs",
+      "result": "Success; about:blank available"
+    },
+    {
+      "operation": "navigate http://localhost:5173/?art=v3 before starting Vite",
+      "result": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "operation": "Start local Vite 8.3.8 bound to 127.0.0.1:5173",
+      "result": "Vite ready"
+    },
+    {
+      "operation": "navigate printed bare-IP URL",
+      "result": "PreToolUse url-guard rejected bare-IP URL"
+    },
+    {
+      "operation": "navigate original localhost URL",
+      "result": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "operation": "Restart Vite bound to localhost:5173",
+      "result": "Vite ready"
+    },
+    {
+      "operation": "navigate localhost URL",
+      "result": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "operation": "Check localhost HTTP status from workspace",
+      "result": "Network access to localhost blocked: local/private network addresses blocked by sandbox policy"
+    },
+    {
+      "operation": "Repeat same HTTP status check with require_escalated",
+      "result": "Same local/private network sandbox policy rejection"
+    }
+  ],
+  "gpu_verified": false,
+  "reduced_motion_verified_in_browser": false,
+  "artwork_changed": false,
+  "guard_or_sandbox_rules_changed": false,
+  "alternative_transport_used": false,
+  "cleanup": "Temporary Vite stopped after attempted verification"
+}

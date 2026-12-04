@@ -1,0 +1,199 @@
+{
+  "scene_id": "cover",
+  "variant": "portrait",
+  "status": "approved_visual",
+  "approval_scope": "Master only; three layer candidates await user acceptance.",
+  "source_asset": "cover_p_master",
+  "source_candidate": "art-pipeline-v3/candidates/cover_p_master/v002.webp",
+  "source_game_path": "public/art/v3/_masters/cover_p.webp",
+  "source_sha256": "0ceca24be60eedc546c691d81532737e328646e52ab5d22ed7d659f91086b9dc",
+  "approval_record": "art-pipeline-v3/runs/cover_p_master/20261129T203953805452Z/approval.json",
+  "canvas": [
+    1200,
+    1800
+  ],
+  "box_format": "[x0,y0,x1,y1] normalized to fullportraitcanvas, like src/engine/anims.ts AnimSpec.box",
+  "zones_normalized": {
+    "header": [
+      0,
+      0,
+      1,
+      0.12
+    ],
+    "scene": [
+      0,
+      0.12,
+      1,
+      0.62
+    ],
+    "actor_floor": [
+      0,
+      0.62,
+      1,
+      0.8
+    ],
+    "dialogue": [
+      0.2,
+      0.8,
+      0.8,
+      1
+    ],
+    "central60": [
+      0.2,
+      0,
+      0.8,
+      1
+    ]
+  },
+  "title_clear_pink_rect_pixels": [
+    370,
+    410,
+    820,
+    550
+  ],
+  "anim_boxes": {
+    "cover_smoke": [
+      0.735,
+      0.33444444444444443,
+      0.8891666666666667,
+      0.43333333333333335
+    ]
+  },
+  "animation_reference": {
+    "id": "cover_smoke",
+    "file": "public/art/v3/cover/anim_smoke.webp",
+    "sha256": "d0181f6f2955bf5c01a5fe11e71f77fc258daa114d708b76213fdfa03ff140fd",
+    "cols": 3,
+    "rows": 2,
+    "count": 6,
+    "fps": 6,
+    "poster": 0,
+    "layer": "mid"
+  },
+  "smoke_calibration": {
+    "pixel_box": [
+      882,
+      602,
+      1067,
+      780
+    ],
+    "rendered_cell": [
+      185,
+      178
+    ],
+    "source_cell": [
+      420,
+      404
+    ],
+    "source_poster_emitter": [
+      90,
+      398
+    ],
+    "master_chimney_tip": [
+      922,
+      775
+    ],
+    "mapped_poster_emitter": [
+      921.64,
+      777.36
+    ],
+    "emitter_x_range_over6frames": [
+      916.8,
+      926.49
+    ],
+    "visible_union_over6frames": [
+      900.5,
+      631.52,
+      1004.89,
+      777.8
+    ],
+    "phone_crop": [
+      184,
+      0,
+      1016,
+      1800
+    ],
+    "phone_visible_right_margin_px": 11.1,
+    "notes": "Fullcellbox includes transparentpadding outsidephonecrop; visibleplume fits. Uppercurl partly outsidecentral60 but insidephone. About2pxcapoverlap to avoid posterframegap.",
+    "scope": "Static measured placement; camera/tilt/filtering untested."
+  },
+  "layer_allocation": {
+    "far": "Opaque sky,sun,apartments with7smallstaticroofpipes/roofsteps,andcontinuousfloor.",
+    "mid": "Largevent/chimneygroup and2TVaerials; alpha.",
+    "near": "Two edgeparapets only; centeralpha."
+  },
+  "browser_verified": false,
+  "runtime_connected": false,
+  "candidate_review": "art-pipeline-v3/candidates/mobile_portrait/cover/layers-review-v002/index.html",
+  "candidate_layers": {
+    "cover_p_far": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "opaque",
+      "binary_alpha": true,
+      "sha256": "06f5532da7ea9fee2b1c8124e813ba08a2d35a55ff4bd92cce1104ce09d1bf81",
+      "visible_bounds": [
+        0,
+        0,
+        1200,
+        1800
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "hero_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/cover/layers-review-v002/audit.json"
+    },
+    "cover_p_mid": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "598d96501f35bc041ddd37919e2e4a87fb4a60565b568df87a795be72d167bca",
+      "visible_bounds": [
+        136,
+        611,
+        1171,
+        1124
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "hero_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/cover/layers-review-v002/audit.json"
+    },
+    "cover_p_near": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "0a8e7f6c9fa27a3700ae547921f4eea5ea96962c8e38d486bbe996a72e668b85",
+      "visible_bounds": [
+        0,
+        1173,
+        1200,
+        1409
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "hero_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/cover/layers-review-v002/audit.json"
+    }
+  },
+  "static_review": "art-pipeline-v3/candidates/mobile_portrait/cover/layers-review-v002/audit.json",
+  "layer_acceptance": {
+    "record": "art-pipeline-v3/runs/mobile_portrait_cover_publication/v001/approval.json",
+    "accepted_at": "2026-11-30T13:15:56.187702+00:00",
+    "scope": "Art layers and reviewed smokeplacement only; runtime unverified."
+  }
+}

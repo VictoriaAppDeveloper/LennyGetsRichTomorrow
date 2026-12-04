@@ -1,0 +1,222 @@
+{
+  "scene_id": "finale",
+  "variant": "portrait",
+  "status": "approved_visual",
+  "approval_scope": "Master only; five layer candidates await user acceptance.",
+  "source_asset": "finale_p_master",
+  "source_candidate": "art-pipeline-v3/candidates/finale_p_master/v002.webp",
+  "source_game_path": "public/art/v3/_masters/finale_p.webp",
+  "source_sha256": "9dcb1736997cb788cf18e4a69af46ec447df7ecac5ba73b068ed1429476c81a4",
+  "approval_record": "art-pipeline-v3/runs/finale_p_master/20261129T201219793340Z/approval.json",
+  "canvas": [
+    1200,
+    1800
+  ],
+  "same_camera_as": "alarm_p_master",
+  "zones_normalized": {
+    "header": [
+      0,
+      0,
+      1,
+      0.12
+    ],
+    "scene": [
+      0,
+      0.12,
+      1,
+      0.62
+    ],
+    "actor_floor": [
+      0,
+      0.62,
+      1,
+      0.8
+    ],
+    "dialogue": [
+      0.2,
+      0.8,
+      0.8,
+      1
+    ],
+    "central60": [
+      0.2,
+      0,
+      0.8,
+      1
+    ]
+  },
+  "master_object_bounds_approximate": {
+    "clock": [
+      741,
+      837,
+      853,
+      981
+    ],
+    "can": [
+      690,
+      882,
+      732,
+      973
+    ]
+  },
+  "candidate_layers": {
+    "finale_p_far": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "opaque",
+      "binary_alpha": true,
+      "sha256": "efbfb30b9e1f4091ffd76c382c70958723bfd9056d23f9c11dc9464ccbb477d4",
+      "visible_bounds": [
+        0,
+        0,
+        1200,
+        1800
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "hero_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/finale/layers-review-v002/audit.json"
+    },
+    "finale_p_mid": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "23d345dcb1c9494237688857efe05a1710021a2208fb9a4a35706b0a27a9b775",
+      "visible_bounds": [
+        639,
+        757,
+        1200,
+        1508
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "hero_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/finale/layers-review-v002/audit.json"
+    },
+    "finale_p_near": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "d0f302009be6a714528af89b52cfed585ffafb9ba5f9809718915870be1f1bf8",
+      "visible_bounds": [
+        0,
+        990,
+        147,
+        1513
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "hero_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/finale/layers-review-v002/audit.json"
+    },
+    "finale_p_obj_alarm": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "e13e7fa78216c89b70d4509800419b4f51f3cf410ad3f5cf4c00a025061ff6d2",
+      "visible_bounds": [
+        741,
+        838,
+        852,
+        978
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "hero_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/finale/layers-review-v002/audit.json",
+      "enclosed_transparent_holes": 3
+    },
+    "finale_p_obj_can": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "9cc27cd8e3f9f6d5b9822a6cfad278b81b487a460052030db691f192b396577d",
+      "visible_bounds": [
+        690,
+        882,
+        732,
+        973
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "hero_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/finale/layers-review-v002/audit.json"
+    }
+  },
+  "review": "art-pipeline-v3/candidates/mobile_portrait/finale/layers-review-v002/index.html",
+  "anim_boxes": {},
+  "animation_placement": "Ringing box will be derived from accepted obj_alarm alpha. No runtime changes made.",
+  "hero_preview": {
+    "source_sha256": "f5b011a2fa932e590803715a16c61d2469a6eddefb0ff26c55b1d7ba26d298a0",
+    "hero_source_sha256": "8a694836095a9e829e5012599e8693f3cf131ee713731261edb21dc582707730",
+    "source_size": [
+      1200,
+      1800
+    ],
+    "viewports": {
+      "central60": {
+        "crop": [
+          240,
+          0,
+          960,
+          1800
+        ],
+        "size": [
+          720,
+          1800
+        ]
+      },
+      "phone390": {
+        "crop": [
+          184,
+          0,
+          1016,
+          1800
+        ],
+        "size": [
+          390,
+          844
+        ]
+      }
+    },
+    "hero_origin": [
+      207,
+      548
+    ],
+    "hero_size": [
+      450,
+      900
+    ],
+    "actual_feet_y": 1440
+  },
+  "browser_verified": false,
+  "layer_acceptance": {
+    "record": "art-pipeline-v3/runs/mobile_portrait_finale_publication/v001/approval.json",
+    "accepted_at": "2026-11-29T20:35:30.572858+00:00",
+    "scope": "Art only, browser/runtime unverified."
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "scene_id": "idea",
+  "variant": "portrait",
+  "status": "approved_visual",
+  "approval_scope": "Master only, five layers await acceptance.",
+  "source_asset": "idea_p_master",
+  "source_candidate": "art-pipeline-v3/candidates/idea_p_master/v003.webp",
+  "source_game_path": "public/art/v3/_masters/idea_p.webp",
+  "source_sha256": "1863cc67124f00422ad86fccdc16589e2357a3ba3047b0e964ca7a371f9a53f0",
+  "approval_record": "art-pipeline-v3/runs/idea_p_master/20261130T132204701816Z/approval.json",
+  "canvas": [
+    1200,
+    1800
+  ],
+  "hero_preview": {
+    "source_sha256": "3beb2db22c8b3a8fba4d7ef4be671428213715d45d11acaa3283018828f014c1",
+    "hero_source_sha256": "8a694836095a9e829e5012599e8693f3cf131ee713731261edb21dc582707730",
+    "source_size": [
+      1200,
+      1800
+    ],
+    "viewports": {
+      "central60": {
+        "crop": [
+          240,
+          0,
+          960,
+          1800
+        ],
+        "size": [
+          720,
+          1800
+        ]
+      },
+      "phone390": {
+        "crop": [
+          184,
+          0,
+          1016,
+          1800
+        ],
+        "size": [
+          390,
+          844
+        ]
+      }
+    },
+    "hero_origin": [
+      275,
+      548
+    ],
+    "hero_size": [
+      450,
+      900
+    ],
+    "actual_feet_y": 1440
+  },
+  "hero_center_x": 500,
+  "zones_normalized": {
+    "header": [
+      0,
+      0,
+      1,
+      0.12
+    ],
+    "scene": [
+      0,
+      0.12,
+      1,
+      0.62
+    ],
+    "actor_floor": [
+      0,
+      0.62,
+      1,
+      0.8
+    ],
+    "dialogue": [
+      0.2,
+      0.8,
+      0.8,
+      1
+    ],
+    "central60": [
+      0.2,
+      0,
+      0.8,
+      1
+    ]
+  },
+  "master_object_bounds_approximate": {
+    "phone": [
+      791,
+      948,
+      968,
+      1087
+    ],
+    "stamp": [
+      394,
+      335,
+      577,
+      518
+    ]
+  },
+  "candidate_layers": {
+    "idea_p_far": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "opaque",
+      "binary_alpha": true,
+      "sha256": "b864f859248b5cb52f7da3f52ef3cfaadd6510b0c4ab8b1686a5b428d28131bb",
+      "visible_bounds": [
+        0,
+        0,
+        1200,
+        1800
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "hero_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/idea/layers-review-v002/audit.json"
+    },
+    "idea_p_mid": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "af6c6158599057c00b1936e95013d1b9e507b711b97a94c608318f200fc580e0",
+      "visible_bounds": [
+        0,
+        321,
+        1200,
+        1388
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "hero_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/idea/layers-review-v002/audit.json"
+    },
+    "idea_p_near": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "197e9f476786828c44a06256f216fad121081f4bf5f9b480a97934b231cc9112",
+      "visible_bounds": [
+        0,
+        1087,
+        197,
+        1774
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "hero_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/idea/layers-review-v002/audit.json"
+    },
+    "idea_p_obj_phone": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "09b86480e5f5ccb84a625b2b8250ce1e129da5b8861ff0131d07ac3b8e5565e9",
+      "visible_bounds": [
+        792,
+        948,
+        967,
+        1085
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "hero_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/idea/layers-review-v002/audit.json"
+    },
+    "idea_p_obj_idea": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "46320ef5d26cfdaab68d1e283f490b72b0c3fcd8c00feafc822d4fa1827fe398",
+      "visible_bounds": [
+        394,
+        335,
+        579,
+        518
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "hero_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/idea/layers-review-v002/audit.json"
+    }
+  },
+  "candidate_review": "art-pipeline-v3/candidates/mobile_portrait/idea/layers-review-v002/index.html",
+  "anim_boxes": {},
+  "animation_placement": "Phonepulse box derived from accepted obj_phone alpha after layeracceptance; existing sheet reused.",
+  "nonblocking_limitations": [
+    "Cold cup mostlycropped at far-right, as acceptedmaster."
+  ],
+  "browser_verified": false,
+  "runtime_connected": false,
+  "static_review": "art-pipeline-v3/candidates/mobile_portrait/idea/layers-review-v002/audit.json",
+  "layer_acceptance": {
+    "record": "art-pipeline-v3/runs/mobile_portrait_idea_publication/v001/approval.json",
+    "accepted_at": "2026-11-30T13:53:30.750541+00:00",
+    "scope": "Art only; portrait runtime unverified."
+  }
+}

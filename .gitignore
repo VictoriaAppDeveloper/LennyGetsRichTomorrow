@@ -1,0 +1,66 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+__pycache__/
+.venv/
+.DS_Store
+dist
+dist-ssr
+coverage
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+*.tsbuildinfo
+
+.eslintcache
+
+# Cypress
+/cypress/videos/
+/cypress/screenshots/
+
+# Vitest
+__screenshots__/
+
+# Vite
+*.timestamp-*-*.mjs
+
+# Исходники и референсы вне проекта (не публикуем)
+/*.zip
+/images.jpeg
+
+# Артефакты инструментов
+.playwright-mcp/
+.claude/
+
+# Пустые файлы-заглушки песочницы Claude Code в корне проекта
+/.bashrc
+/.bash_profile
+/.zshrc
+/.zprofile
+/.profile
+/.gitconfig
+/.gitmodules
+/.mcp.json
+/.ripgreprc
+/.aws/
+/.codex/
+
+# Черновые генерации арт-пайплайна (в сборку идёт только public/art)
+/art-pipeline-v3/candidates/
+/art-pipeline-v3/runs/

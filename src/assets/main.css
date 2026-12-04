@@ -1,0 +1,79 @@
+/* Палитра интерфейса — как на референсе «2K17»: чёрные плашки, белый текст, розовый акцент.
+   Цвета Yani Neko живут только в арте и заглушках (src/engine/placeholders.ts). */
+:root {
+  --cream: #fff;
+  --ink: #000;
+  --pink: #ff4fb8;
+  /* розовый для текста на белом: --pink там не проходит по контрасту */
+  --pink-ink: #c2127a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --display: 'Bodoni MT', Didot, 'Playfair Display', 'Times New Roman', serif;
+  --pixel: 'Pixelify Sans', monospace;
+  /* название: комикс-шрифт Bangers (pnpm add @fontsource/bangers), пока не поставлен — запасной жирный */
+  --title: 'Bangers', Impact, 'Arial Black', sans-serif;
+}
+
+/* документ не скроллится: скролл живёт в контейнере .scroller (StageView), иначе адресная строка телефона прыгает */
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--cream);
+  font-family: 'Arial Narrow', Bahnschrift, 'Roboto Condensed', system-ui, sans-serif;
+  font-stretch: condensed;
+  font-size: 1.05rem;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Рамка-кнопка в духе santionispirits.com */
+.btn {
+  padding: 0.6rem 1.6rem;
+  background: var(--ink);
+  color: var(--cream);
+  border: 3px solid var(--cream);
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  background: var(--cream);
+  color: var(--ink);
+  transform: translate(-2px, -2px);
+}
+
+.btn--accent {
+  border-color: var(--pink);
+  color: var(--pink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--pink);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

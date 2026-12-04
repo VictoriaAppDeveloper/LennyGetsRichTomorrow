@@ -1,0 +1,322 @@
+{
+  "scene_id": "strategy",
+  "status": "approved_visual",
+  "source_asset": "strategy_master",
+  "source_candidate": "art-pipeline-v3/candidates/strategy_master/v002.webp",
+  "source_sha256": "f527d1c5d3e8fa74cfedf5370c9fd9f1df5f05a6f58b7295490c2eb2dcc770db",
+  "canvas": [
+    3000,
+    1688
+  ],
+  "camera": {
+    "description": "slightly elevated three-quarter cafe balcony view; sky above distant roof group, horizontal balcony rail across middle, small oval table right, cropped chair back lower-left",
+    "calibration": "qualitative only; no measured 3D camera calibration"
+  },
+  "regions_normalized_approximate": {
+    "sky": [
+      0,
+      0,
+      1,
+      0.43
+    ],
+    "distant_roofs_and_visible_facades": [
+      0,
+      0.183,
+      1,
+      0.642
+    ],
+    "railing_top_bar": [
+      0,
+      0.428,
+      1,
+      0.48
+    ],
+    "railing_with_balusters_and_lower_bar": [
+      0,
+      0.428,
+      1,
+      0.672
+    ],
+    "tabletop": [
+      0.54,
+      0.51,
+      0.854,
+      0.699
+    ],
+    "table_legs_and_shadow": [
+      0.558,
+      0.676,
+      0.9,
+      0.916
+    ],
+    "pink_cup": [
+      0.66,
+      0.472,
+      0.726,
+      0.56
+    ],
+    "black_cup": [
+      0.753,
+      0.492,
+      0.826,
+      0.583
+    ],
+    "blank_napkin": [
+      0.573,
+      0.562,
+      0.697,
+      0.655
+    ],
+    "foreground_chair_back": [
+      0,
+      0.768,
+      0.194,
+      1
+    ],
+    "quiet_actor_floor": [
+      0.215,
+      0.705,
+      0.525,
+      0.985
+    ]
+  },
+  "regions_accuracy": "Operator estimates for layer planning; original image authoritative. Pink mask and lower table ink bounds measured; napkin polygon estimated visually.",
+  "napkin": {
+    "outline_polygon_operator_estimate": [
+      [
+        1818,
+        952
+      ],
+      [
+        2083,
+        975
+      ],
+      [
+        2020,
+        1096
+      ],
+      [
+        1724,
+        1068
+      ]
+    ],
+    "bounds_operator_estimate": [
+      1720,
+      950,
+      2095,
+      1105
+    ],
+    "blank_interior_verified_rectangle": [
+      1840,
+      990,
+      1980,
+      1050
+    ],
+    "blank_interior_sample_color": "#F4F3EE",
+    "blank_interior_sample_pixels": 8400,
+    "operator_visual_review": "No internal lines, diagrams, text or symbols noticed; isolated edge/contact shadow along right side.",
+    "inside_central_safe_area": true,
+    "future_extraction": "Retain napkin outline and own right contact shadow only; tabletop must be completed underneath in mid."
+  },
+  "pink_cup": {
+    "exact_pink_bounds": [
+      2030,
+      831,
+      2169,
+      933
+    ],
+    "pink_components": 1,
+    "pink_pixels": 10809,
+    "content": "Single blank flat pink cup body; handle and rim ink/paper.",
+    "inside_central_safe_area": true
+  },
+  "layer_allocation": {
+    "far": "continuous opaque paper sky and balcony floor reconstructed behind roofs, railing, table and cropped chair; no objects or their shadows",
+    "back": "all distant roof/chimney groups AND attached visible facade surfaces/windows below them; alpha; reconstruct behind railing/table",
+    "mid": "entire balcony railing including top/bottom rails and balusters, right cafe table and exactly two cups, plus their own ink shadows; remove napkin and its edge/contact shadow, reconstruct tabletop underneath; alpha elsewhere",
+    "near": "only cropped lower-left chair back/furniture edge; no duplicate table edge or railing; alpha",
+    "obj_napkin": "blank paper napkin, its ink outline and own right contact shadow, exactly at master position, transparent outside full-size canvas",
+    "dive_napkin": "new full-frame close-up of same approved blank napkin; no diagram/text/marks; opaque"
+  },
+  "review_notes": [
+    "Lower table foot/ink extends to around y1545, about 25px beyond nominal safe area bottom y1519; whole table visible on full canvas. Main tabletop, cups and napkin inside safe area.",
+    "Lowest foot leaves about 143px of floor to frame bottom, less than prompt target 220px; disclosed for visual review.",
+    "Foreground chair and distant buildings intentionally continue/crop at image edges."
+  ],
+  "runtime_checks": "No live actor, camera/parallax, napkin hotspot or dive tests.",
+  "source_game_path": "public/art/v3/_masters/strategy.webp",
+  "source_game_sha256": "f527d1c5d3e8fa74cfedf5370c9fd9f1df5f05a6f58b7295490c2eb2dcc770db",
+  "approval_record": "art-pipeline-v3/runs/strategy_master/20261126T182904111973Z/approval.json",
+  "derivation_clarifications": [
+    {
+      "asset": "strategy_far",
+      "decision": "Uniform paper-colored sky and balcony floor. All skyline/roof/facade strokes belong to back, railing/table/cups/shadows to mid. No horizon or floor seam is invented.",
+      "reason": "Approved master has same flat paper sky and floor with no independent floor pattern.",
+      "master_image_changed": false
+    }
+  ],
+  "far_candidate": {
+    "asset_id": "strategy_far",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/strategy_far/v001.webp",
+    "sha256": "7f5dd96b531135414aaa522e8e8afb4510daa2694fd1bb8efd9ac807309d1025",
+    "technical_review": "art-pipeline-v3/runs/strategy_far/20261126T183323580036Z/technical-review-v001.json",
+    "note": "Uniform paper sky/floor; no objects or invented seam/horizon.",
+    "source_game_path": "public/art/v3/strategy/far.webp",
+    "source_game_sha256": "7f5dd96b531135414aaa522e8e8afb4510daa2694fd1bb8efd9ac807309d1025",
+    "approval_record": "art-pipeline-v3/runs/strategy_far/20261126T183323580036Z/approval.json"
+  },
+  "back_candidate": {
+    "asset_id": "strategy_back",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/strategy_back/v001.webp",
+    "sha256": "e2ab9c72ae1c4d00cac25f1476b228a017d1c1fe43bc82e9c5e15b508f14af3f",
+    "technical_review": "art-pipeline-v3/runs/strategy_back/20261126T183807528377Z/technical-review-v001.json",
+    "static_composite": "art-pipeline-v3/candidates/strategy_back/composite-v001.png",
+    "visible_bounds": [
+      0,
+      316,
+      3000,
+      1085
+    ],
+    "residuals": [
+      "Sampled skyline/chimney vertical anchors differ 1-3px from master.",
+      "Occluded roof hatching and lower facade edges are reconstructed qualitatively; not pixel-exact."
+    ],
+    "source_game_path": "public/art/v3/strategy/back.webp",
+    "source_game_sha256": "e2ab9c72ae1c4d00cac25f1476b228a017d1c1fe43bc82e9c5e15b508f14af3f",
+    "approval_record": "art-pipeline-v3/runs/strategy_back/20261126T183807528377Z/approval.json"
+  },
+  "mid_candidate": {
+    "asset_id": "strategy_mid",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/strategy_mid/v001.webp",
+    "sha256": "2b5fb7a23b1145d0d82ac6174f6d748fa4111fc7fed9b3fa0c287fdf4cbe13cf",
+    "technical_review": "art-pipeline-v3/runs/strategy_mid/20261126T184451390852Z/technical-review-v001.json",
+    "static_composite": "art-pipeline-v3/candidates/strategy_mid/composite-v001.png",
+    "visible_bounds": [
+      0,
+      727,
+      3000,
+      1548
+    ],
+    "pink_bounds": [
+      2030,
+      830,
+      2169,
+      935
+    ],
+    "napkin_removed_verified_polygon": [
+      [
+        1818,
+        952
+      ],
+      [
+        2083,
+        975
+      ],
+      [
+        2020,
+        1096
+      ],
+      [
+        1724,
+        1068
+      ]
+    ],
+    "residuals": [
+      "Sampled table/rail/feet edges and cup outline vary by a few pixels; generated hatching/edge highlights not pixel-exact.",
+      "Approved master table foot already beyond safe area; position retained, candidate bottom y1548."
+    ],
+    "source_game_path": "public/art/v3/strategy/mid.webp",
+    "source_game_sha256": "2b5fb7a23b1145d0d82ac6174f6d748fa4111fc7fed9b3fa0c287fdf4cbe13cf",
+    "approval_record": "art-pipeline-v3/runs/strategy_mid/20261126T184451390852Z/approval.json"
+  },
+  "near_candidate": {
+    "asset_id": "strategy_near",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/strategy_near/v001.webp",
+    "sha256": "67dc1a8023a27286c3a5af873b563041d692ea077ed86662dc7b025b4aeaa5ae",
+    "technical_review": "art-pipeline-v3/runs/strategy_near/20261126T185007488380Z/technical-review-v001.json",
+    "static_composite": "art-pipeline-v3/candidates/strategy_near/composite-v001.png",
+    "visible_bounds": [
+      0,
+      1292,
+      580,
+      1688
+    ],
+    "residuals": [
+      "Chair contours and hatching differ slightly from master; sampled anchors in report; not pixel-exact."
+    ],
+    "source_game_path": "public/art/v3/strategy/near.webp",
+    "source_game_sha256": "67dc1a8023a27286c3a5af873b563041d692ea077ed86662dc7b025b4aeaa5ae",
+    "approval_record": "art-pipeline-v3/runs/strategy_near/20261126T185007488380Z/approval.json"
+  },
+  "background_scene_composite": {
+    "status": "approved_visual",
+    "path": "art-pipeline-v3/candidates/strategy_near/composite-v001.png",
+    "review": "art-pipeline-v3/runs/strategy_near/20261126T185007488380Z/background-composite-review-v001.json",
+    "napkin_object_included": false,
+    "runtime_verified": false,
+    "approval_record": "art-pipeline-v3/runs/strategy_near/20261126T185007488380Z/background-composite-approval-v001.json",
+    "approved_at": "2026-11-26T18:58:57.653662+00:00"
+  },
+  "napkin_candidate": {
+    "asset_id": "strategy_obj_napkin",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/strategy_obj_napkin/v001.webp",
+    "sha256": "7f9e6144733ac860312e060d6b21d642287b7d4e930c16626cbd4d08e8e2826f",
+    "technical_review": "art-pipeline-v3/runs/strategy_obj_napkin/20261126T185900680557Z/technical-review-v001.json",
+    "visible_bounds": [
+      1714,
+      949,
+      2090,
+      1104
+    ],
+    "blank_interior_verified_rectangle": [
+      1840,
+      990,
+      1980,
+      1050
+    ],
+    "residuals": [
+      "Contour thickness, skew and contact shadow vary slightly from master; sampled anchors in report, not pixel-exact.",
+      "At row y1020 the last right-shadow ink pixel ends14px earlier than master; main right outline measured separately. This is generated shadow hatching variation, not a14px object translation."
+    ],
+    "source_game_path": "public/art/v3/strategy/obj_napkin.webp",
+    "source_game_sha256": "7f9e6144733ac860312e060d6b21d642287b7d4e930c16626cbd4d08e8e2826f",
+    "approval_record": "art-pipeline-v3/runs/strategy_obj_napkin/20261126T185900680557Z/approval.json"
+  },
+  "full_scene_composite": {
+    "status": "approved_visual",
+    "path": "art-pipeline-v3/candidates/strategy_obj_napkin/composite-v001.png",
+    "review": "art-pipeline-v3/runs/strategy_obj_napkin/20261126T185900680557Z/scene-composite-review-v001.json",
+    "napkin_object_included": true,
+    "runtime_verified": false,
+    "approval_record": "art-pipeline-v3/runs/strategy_obj_napkin/20261126T185900680557Z/scene-composite-approval-v001.json",
+    "approved_at": "2026-11-26T19:04:41.002947+00:00"
+  },
+  "dive_napkin_candidate": {
+    "asset_id": "strategy_dive_napkin",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/strategy_dive_napkin/v001.webp",
+    "sha256": "0cdd4fb9c0c8dc0d5c4080dd70d806774bbbbc19b9d9debd7fb38de9a1d892c8",
+    "technical_review": "art-pipeline-v3/runs/strategy_dive_napkin/20261126T190443912721Z/technical-review-v001.json",
+    "blank_overlay_region": {
+      "bounds": [
+        300,
+        169,
+        2700,
+        1519
+      ],
+      "pixels": 3240000,
+      "all_opaque_paper": true,
+      "ink_pixels": 0
+    },
+    "camera": "New extreme close-up, nearly overhead, slight paper skew; not same framing as scene.",
+    "runtime_verified": false,
+    "source_game_path": "public/art/v3/strategy/dive_napkin.webp",
+    "source_game_sha256": "0cdd4fb9c0c8dc0d5c4080dd70d806774bbbbc19b9d9debd7fb38de9a1d892c8",
+    "approval_record": "art-pipeline-v3/runs/strategy_dive_napkin/20261126T190443912721Z/approval.json"
+  }
+}

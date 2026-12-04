@@ -1,0 +1,76 @@
+--- art-pipeline-v3/AGENTS.md (before)
++++ art-pipeline-v3/AGENTS.md (integrated)
+@@ -10,7 +10,7 @@
+ - Manifest: `art-manifest.json`
+ - Prompts: `prompts/*.txt`
+ - Approved local references: `references/`
+-- Asset output root: `public/art/v3/`
++- Asset output root: `../public/art/v3/` (repository root, outside this tools folder)
+ - Utility scripts: `process.py`, `validate.py`, `tools/artctl.py`
+ 
+ ## Non-negotiable art rules
+@@ -41,11 +41,11 @@
+ 
+ ## Codex workflow
+ When asked to continue production:
+-1. Run `python tools/artctl.py summary`.
+-2. Run `python tools/artctl.py next`.
+-3. Show the selected asset's prompt path and resolved references with `python tools/artctl.py show <id>`.
+-4. After art is accepted by the user, update status with `python tools/artctl.py status <id> approved_visual`.
+-5. After image post-processing and validation, update to `ready` or `done`.
++1. From repository root run `pnpm art summary`; from this folder use `python3 tools/artctl.py summary`.
++2. Run `pnpm art next`; respect `production_order` and reference blockers in the manifest.
++3. Show prompt and references with `pnpm art show <id>`, then freeze the request using `pnpm art prepare <id>`.
++4. After explicit user acceptance, run `pnpm art status <id> approved_visual --user-approved`.
++5. After processing and validation, update to `ready` or `done`, then `pnpm art:sync`. See `PROGRESS.md` and `README.md` for resume context and repository paths.
+ 
+ ## What Codex should do well
+ - Keep track of progress.
+--- art-pipeline-v3/skills/art-pipeline/SKILL.md (before)
++++ art-pipeline-v3/skills/art-pipeline/SKILL.md (integrated)
+@@ -14,13 +14,20 @@
+ - `validate.py`
+ - `tools/artctl.py`
+ 
++## Repository integration
++All paths in Required repository context are relative to `art-pipeline-v3/`.
++Game outputs are relative to the repository root. Read `art-pipeline-v3/PROGRESS.md`
++when resuming. Use built-in `image_gen.imagegen`; keep prompt snapshots, declared
++references and originals in a versioned run. CLI/API fallback requires user authorization.
++Do not silently replace approved images.
++
+ ## Fast-start checklist
+ 1. Read `AGENTS.md`.
+-2. Run `python tools/artctl.py summary`.
+-3. Run `python tools/artctl.py next`.
+-4. Run `python tools/artctl.py show <asset_id>`.
++2. From repository root run `pnpm art summary`.
++3. Run `pnpm art next` (explicit production order and approved references).
++4. Run `pnpm art show <asset_id>`, then `pnpm art prepare <asset_id>`.
+ 5. Use the prompt in `prompts/...` and only the resolved references.
+-6. After user approval, update status.
++6. Record the result with `pnpm art record <run> <source>`; keep review until explicit user approval.
+ 
+ ## Generation discipline
+ ### Characters
+@@ -46,13 +53,13 @@
+ 
+ ## Suggested commands
+ ```bash
+-python tools/artctl.py summary
+-python tools/artctl.py next
+-python tools/artctl.py show sanya_pose
+-python process.py sanya_pose path/to/raw.png --root .
+-python validate.py --root .
+-python tools/artctl.py status sanya_pose approved_visual
+-python tools/artctl.py status sanya_pose ready
++pnpm art summary
++pnpm art next
++pnpm art show sanya_pose
++pnpm art:process sanya_pose path/to/raw.png --candidate
++pnpm art:validate
++pnpm art status sanya_pose approved_visual --user-approved
++pnpm art status sanya_pose ready
+ ```
+ 
+ ## User-facing behavior

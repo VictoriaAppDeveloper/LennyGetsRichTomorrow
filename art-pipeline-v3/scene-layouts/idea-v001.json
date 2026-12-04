@@ -1,0 +1,129 @@
+{
+  "scene_id": "idea",
+  "status": "approved_visual",
+  "source_asset": "idea_master",
+  "source_candidate": "art-pipeline-v3/candidates/idea_master/v002.webp",
+  "source_sha256": "159c93436a19277df14ce4f22578b5d3c88b750e3ee37675cc05ff31623cb5e0",
+  "canvas": [
+    3000,
+    1688
+  ],
+  "camera": {
+    "description": "slightly elevated three-quarter kitchen view, counter/stove on left rear, courtyard window upper-right, table right foreground, chair lower-left",
+    "calibration": "qualitative only; no measured 3D camera calibration"
+  },
+  "regions_normalized_approximate": {
+    "rear_cabinets_sink_stove": [
+      0,
+      0,
+      0.355,
+      0.79
+    ],
+    "kettle": [
+      0.22,
+      0.28,
+      0.312,
+      0.415
+    ],
+    "window_with_sill_and_courtyard": [
+      0.431,
+      0,
+      0.887,
+      0.45
+    ],
+    "table": [
+      0.495,
+      0.505,
+      0.985,
+      1
+    ],
+    "cold_cup": [
+      0.64,
+      0.5,
+      0.729,
+      0.653
+    ],
+    "phone": [
+      0.737,
+      0.569,
+      0.871,
+      0.746
+    ],
+    "foreground_chair": [
+      0,
+      0.724,
+      0.24,
+      1
+    ],
+    "quiet_actor_floor": [
+      0.25,
+      0.79,
+      0.49,
+      0.99
+    ],
+    "future_idea_overlay_airspace": [
+      0.35,
+      0.44,
+      0.48,
+      0.63
+    ]
+  },
+  "regions_accuracy": "Operator estimates for layer planning; source image is authoritative, not approximate boxes. Phone screen bounds measured from processed pink mask.",
+  "phone_screen": {
+    "pixel_bounds": [
+      2248,
+      977,
+      2567,
+      1206
+    ],
+    "pink_components": 1,
+    "content": "flat pink, no text/icons noticed",
+    "safe_area_pixels": [
+      300,
+      169,
+      2700,
+      1519
+    ],
+    "body_bounds_operator_estimate": [
+      2210,
+      960,
+      2615,
+      1260
+    ],
+    "body_estimate_inside_safe_area": true
+  },
+  "layer_allocation": {
+    "far": "rear/side walls, room corner/baseboards and complete courtyard window/sill, continuous opaque floor reconstructed behind all removed furniture",
+    "back": "left rear upper/lower cabinets, sink/faucet, stove and kettle; connected furniture group and its attached ink shadows; alpha",
+    "mid": "complete right table and one cold cup; remove phone and restore tabletop behind it; alpha",
+    "near": "left foreground chair only; do not duplicate table edge from mid; alpha",
+    "obj_phone": "phone only at master coordinates; retain solid blank pink display; alpha",
+    "dive_phone": "new large close-up of same approved phone with completely blank pink screen; opaque",
+    "obj_idea": "new pink lightbulb/burst overlay, absent from master; position in reserved airspace after visual review"
+  },
+  "future_idea_overlay_note": "Reserved region is an operator proposal for later review, not a finalized placement or an existing object.",
+  "source_game_path": "public/art/v3/_masters/idea.webp",
+  "source_game_sha256": "159c93436a19277df14ce4f22578b5d3c88b750e3ee37675cc05ff31623cb5e0",
+  "approval_record": "art-pipeline-v3/runs/idea_master/20261126T161156778213Z/approval.json",
+  "approval_recorded_at": "2026-11-26T16:19:49.775074+00:00",
+  "idea_overlay_candidate": {
+    "asset_id": "idea_obj_idea",
+    "candidate": "art-pipeline-v3/candidates/idea_obj_idea/v005.webp",
+    "status": "approved_visual",
+    "visible_bounds": [
+      1140,
+      788,
+      1390,
+      1031
+    ],
+    "center": [
+      1265,
+      909.5
+    ],
+    "registration_report": "art-pipeline-v3/runs/idea_obj_idea/20261126T171715776966Z/registration-v001.json",
+    "placement_note": "Static placement accepted by user; live actor and runtime appearance/camera checks remain pending.",
+    "source_game_path": "public/art/v3/idea/obj_idea.webp",
+    "source_game_sha256": "a91320f208881c550931ca8194e15428f30eaf3a96b56a653dfdfc237e5aad81",
+    "approval_record": "art-pipeline-v3/runs/idea_obj_idea/20261126T171715776966Z/approval.json"
+  }
+}

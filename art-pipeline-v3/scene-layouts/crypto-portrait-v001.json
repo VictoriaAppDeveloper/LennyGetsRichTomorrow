@@ -1,0 +1,247 @@
+{
+  "scene_id": "crypto",
+  "variant": "portrait",
+  "status": "approved_visual",
+  "approval_scope": "Master and four layers accepted; portrait runtime/camera not verified.",
+  "source_asset": "crypto_p_master",
+  "source_candidate": "art-pipeline-v3/candidates/crypto_p_master/v002.webp",
+  "source_game_path": "public/art/v3/_masters/crypto_p.webp",
+  "source_sha256": "891df636d16fc3620a41951e9d9504b1c03efe0bdea90f147d7fadf870a5c036",
+  "approval_record": "art-pipeline-v3/runs/crypto_p_master/20261130T204057640265Z/approval.json",
+  "canvas": [
+    1200,
+    1800
+  ],
+  "group_preview": {
+    "source_sha256": "a5fc5236615569cd5ed3c2e360cdd7b7530d5136692eadc4fd3547e1855e4c75",
+    "source_size": [
+      1200,
+      1800
+    ],
+    "phone_crop": [
+      184,
+      0,
+      1016,
+      1800
+    ],
+    "phone_size": [
+      390,
+      844
+    ],
+    "visible_actor_height": 756,
+    "visible_actor_fraction": 0.42,
+    "actors": [
+      {
+        "id": "lyokha",
+        "source": "public/art/v3/lyokha/pose.webp",
+        "source_sha256": "8a694836095a9e829e5012599e8693f3cf131ee713731261edb21dc582707730",
+        "source_alpha_bbox": [
+          131,
+          22,
+          841,
+          2029
+        ],
+        "display_size": [
+          267,
+          756
+        ],
+        "origin": [
+          472,
+          684
+        ],
+        "center_x": 605,
+        "visible_feet_y": 1440
+      },
+      {
+        "id": "sanya",
+        "source": "public/art/v3/sanya/pose.webp",
+        "source_sha256": "11872917a34983517e226c79c76620a84be4f7fddd8f9d52f1d38740e6f18a1d",
+        "source_alpha_bbox": [
+          108,
+          20,
+          782,
+          2045
+        ],
+        "display_size": [
+          252,
+          756
+        ],
+        "origin": [
+          759,
+          684
+        ],
+        "center_x": 885,
+        "visible_feet_y": 1440
+      }
+    ],
+    "feet_y": 1440,
+    "scope": "Static composition only; game camera/parallax not verified.",
+    "source": "composite.webp"
+  },
+  "zones_normalized": {
+    "header": [
+      0,
+      0,
+      1,
+      0.12
+    ],
+    "actor_floor": [
+      0,
+      0.62,
+      1,
+      0.8
+    ],
+    "dialogue": [
+      0.2,
+      0.8,
+      0.8,
+      1
+    ],
+    "central60": [
+      0.2,
+      0,
+      0.8,
+      1
+    ]
+  },
+  "master_object_bounds": {
+    "monitor_with_stand_approx": [
+      269,
+      379,
+      670,
+      715
+    ],
+    "monitor_display_pink": [
+      292,
+      399,
+      655,
+      629
+    ]
+  },
+  "candidate_layers": {
+    "crypto_p_far": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "opaque",
+      "binary_alpha": true,
+      "sha256": "6a000e0b08a2f64d781ee08547db4efbc4998960801404dbd0987c54a306ebda",
+      "visible_bounds": [
+        0,
+        0,
+        1200,
+        1800
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "group_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/crypto/layers-review-v001/technical-review.json"
+    },
+    "crypto_p_mid": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "fd1d10fae8499b02c168df8b4f3febed19faeb09a19f94f13d4f4d073f9b2ca8",
+      "visible_bounds": [
+        0,
+        640,
+        666,
+        1361
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "group_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/crypto/layers-review-v001/technical-review.json"
+    },
+    "crypto_p_near": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "0567ba508929daff18860546f7519dc1811fafdfc2a620d1617229e47047fdb8",
+      "visible_bounds": [
+        1019,
+        1646,
+        1200,
+        1800
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "group_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/crypto/layers-review-v001/technical-review.json"
+    },
+    "crypto_p_obj_monitor": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "c91f8ce7a45dfc078c40ebbe6eb38092a087aa86146c7db4a4f3361a2766f2b4",
+      "visible_bounds": [
+        266,
+        375,
+        672,
+        717
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false,
+      "static_layout": "passed",
+      "group_preview": "passed",
+      "independent_review": "art-pipeline-v3/candidates/mobile_portrait/crypto/layers-review-v001/technical-review.json",
+      "pink_component_count": 1,
+      "pink_pixels": 75264,
+      "pink_bounds": [
+        293,
+        397,
+        655,
+        630
+      ]
+    }
+  },
+  "anim_boxes": {},
+  "animation_placement": "Reuse accepted chart sheet later with measured pink display area of obj_monitor. No new animation or runtime connection.",
+  "nonblocking_limitations": [
+    "Sanya has only5sourcepixels of rightmargin in current staticpreview; camera movement is not accepted or verified."
+  ],
+  "browser_verified": false,
+  "runtime_connected": false,
+  "candidate_review": "art-pipeline-v3/candidates/mobile_portrait/crypto/layers-review-v001/index.html",
+  "static_review": "art-pipeline-v3/candidates/mobile_portrait/crypto/layers-review-v001/technical-review.json",
+  "monitor_display_candidate": {
+    "source": "art-pipeline-v3/candidates/crypto_p_obj_monitor/v001.webp",
+    "pink_bounds": [
+      293,
+      397,
+      655,
+      630
+    ],
+    "pink_bounds_normalized": [
+      0.24416666666666667,
+      0.22055555555555556,
+      0.5458333333333333,
+      0.35
+    ],
+    "pink_pixels": 75264,
+    "mask_rule": "Visible pixels equal #FF4FB8",
+    "future_chart_placement": "Bounds are calibration only; clip reused accepted chart to the pink display mask. Runtime not connected."
+  },
+  "layer_acceptance": {
+    "record": "art-pipeline-v3/runs/mobile_portrait_crypto_publication/v001/approval.json",
+    "accepted_at": "2026-11-30T20:59:52.351654+00:00",
+    "scope": "Art only"
+  }
+}

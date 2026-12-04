@@ -1,0 +1,10 @@
+Use case: background-extraction. Image1 is the approved PORTRAIT COVER master and ONLY reference. Extract ONLY THREE GROUPS at EXACT original coordinates on the SAME full1200x1800 portraitcanvas:
+1. Small LEFT TVAERIAL: originalcrossbars aroundx137..205,y755..792, verticalmast ends at the existing buildingroof aroundy815. Do NOT extend mast below its original roofcontact, never belowy820.
+2. Tall RIGHT TVAERIAL: originaltwo tiers ofcrossbars aroundx978..1171,y611..740; originalmast down toventboxroof. Keep thin blackbars opaque and all open gaps transparent.
+3. LARGE RIGHT VENTILATION BOX and its TWO TALL CAPPED CHIMNEYS, roughlyx810..1165,y775..1120. Keep originalpaperfront, horizontal darkslats, hatchedsidewall, outlines, caps and physicalsurfaces exactly. Mainchimneytip near(922,775). Do not add any third littlepipe onto theventbox.
+
+REMOVE ALL OTHER CONTENT: apartmentwalls/windows/roofsteps AND ALL SEVEN LITTLE STATIC ROOFPIPES nearx59,273,398,482,582,696,750, which remain in far instead. Also remove sky/sun/floor/bothsideparapets/unrelatedshadows. No smoke. This layer contains onlythe TWO AERIALS plus the LARGE VENTGROUP. No littlecylinders, detachedcaps, blackroofslabs, opaquebackgroundrectangles or newprops.
+
+TRACE visiblemastergeometry; no resizing, recentering, zoom/crop/mirroring or invented hiddenbases. Everyfixture is already visiblycomplete; DO NOT lengthen stems/masts below originalroofcontacts. Real alpha outside the threegroups and in antenna gaps. Physicalventbox/chimneypaperandink stay opaque, no falseholes. No pink/green/fullcanvaswhitebackdrop/drawncheckerboard. Keep centralactorfloor anddialogue emptyalpha.
+
+Original black-and-white linocut / woodcut ink illustration. Only ink #0C0C0C, paper #F4F3EE, spot pink #FF4FB8. Flat fills, parallelhatching in two densities, bold irregularcontours. No gray, gradients, blur, noise, characters, text, letters, digits, signature, watermark, labels or borders. ONE full1200x1800 portraitimage only.

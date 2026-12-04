@@ -1,0 +1,107 @@
+{
+  "scene_id": "alarm",
+  "status": "approved_visual",
+  "source_asset": "alarm_master",
+  "source_candidate": "art-pipeline-v3/candidates/alarm_master/v001.webp",
+  "source_sha256": "a6b07ce6e95ed915f2617c6cd6059f2bda01915973e76971a3a21dcf111b0569",
+  "canvas": [
+    3000,
+    1688
+  ],
+  "camera": {
+    "description": "slightly elevated three-quarter bedroom view; bed and nightstand tops and room floor visible; rear wall approximately frontal",
+    "calibration": "qualitative only; no real camera intrinsics or measured 3D coordinates"
+  },
+  "regions_normalized_approximate": {
+    "window_with_curtains": [
+      0.075,
+      0.01,
+      0.5,
+      0.505
+    ],
+    "shelf_group": [
+      0.578,
+      0.035,
+      0.913,
+      0.306
+    ],
+    "bed": [
+      0.62,
+      0.35,
+      1.0,
+      1.0
+    ],
+    "nightstand": [
+      0.472,
+      0.499,
+      0.653,
+      0.775
+    ],
+    "alarm_clock": [
+      0.528,
+      0.371,
+      0.598,
+      0.532
+    ],
+    "foreground_chair_and_draped_blanket": [
+      0.0,
+      0.633,
+      0.232,
+      1.0
+    ],
+    "quiet_actor_floor": [
+      0.24,
+      0.77,
+      0.63,
+      1.0
+    ]
+  },
+  "regions_accuracy": "operator estimates for review; the source image remains the authoritative geometry, not these bounding boxes",
+  "dawn_band": {
+    "pixel_bounds": [
+      408,
+      580,
+      1326,
+      603
+    ],
+    "sample_y": 591,
+    "pink_x_segments": [
+      [
+        409,
+        884
+      ],
+      [
+        940,
+        1326
+      ]
+    ],
+    "segments_note": "one dawn stripe split by the window mullion into two visible areas"
+  },
+  "layer_allocation": {
+    "far": "rear wall, complete window with frame and curtains, and continuous empty floor/baseboard behind removed objects; fully opaque",
+    "back": "two wall shelves with unlabeled books/box, binary alpha",
+    "mid": "complete bed and nightstand; retain bed blanket, remove clock and restore empty tabletop, binary alpha",
+    "near": "left foreground chair-back and the blanket draped over it, binary alpha",
+    "obj_alarm": "clock only at master coordinates, empty dial, binary alpha"
+  },
+  "finale_reference": {
+    "same_camera_and_geometry": true,
+    "changes_allowed": [
+      "replace the dawn stripe in the window with a large flat pink sunrise disc",
+      "add one empty unbranded energy drink can on the nightstand"
+    ],
+    "preserve": [
+      "window frame and curtains",
+      "bed and blanket",
+      "nightstand",
+      "shelves",
+      "chair",
+      "alarm clock coordinates"
+    ],
+    "acceptance_pending": false
+  },
+  "approved_at": "2026-11-26T14:47:31.019639+00:00",
+  "approval_record": "art-pipeline-v3/runs/alarm_master/20261126T142608468303Z/approval.json",
+  "source_game_path": "public/art/v3/_masters/alarm.webp",
+  "source_game_sha256": "a6b07ce6e95ed915f2617c6cd6059f2bda01915973e76971a3a21dcf111b0569"
+}

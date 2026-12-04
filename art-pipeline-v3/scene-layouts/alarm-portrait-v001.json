@@ -1,0 +1,230 @@
+{
+  "scene_id": "alarm",
+  "variant": "portrait",
+  "status": "approved_visual",
+  "approval_scope": "Master composition only; four layer candidates await user acceptance.",
+  "source_asset": "alarm_p_master",
+  "source_candidate": "art-pipeline-v3/candidates/alarm_p_master/v002.webp",
+  "source_game_path": "public/art/v3/_masters/alarm_p.webp",
+  "source_sha256": "03e754b019918eff666ba6aab742936fbf8c7b534f7f908d8a91a5f3e9ade40c",
+  "canvas": [
+    1200,
+    1800
+  ],
+  "zones_normalized": {
+    "header": [
+      0,
+      0,
+      1,
+      0.12
+    ],
+    "scene": [
+      0,
+      0.12,
+      1,
+      0.62
+    ],
+    "actor_floor": [
+      0,
+      0.62,
+      1,
+      0.8
+    ],
+    "dialogue": [
+      0.2,
+      0.8,
+      0.8,
+      1
+    ],
+    "central60": [
+      0.2,
+      0,
+      0.8,
+      1
+    ]
+  },
+  "regions_normalized_approximate": {
+    "window_with_curtains": [
+      0.06,
+      0.13,
+      0.575,
+      0.42
+    ],
+    "shelves": [
+      0.615,
+      0.19,
+      0.965,
+      0.355
+    ],
+    "bed": [
+      0.735,
+      0.42,
+      1,
+      0.835
+    ],
+    "nightstand": [
+      0.55,
+      0.53,
+      0.775,
+      0.675
+    ],
+    "clock": [
+      0.618,
+      0.465,
+      0.711,
+      0.546
+    ],
+    "chair": [
+      0,
+      0.55,
+      0.125,
+      0.845
+    ],
+    "character_corridor": [
+      0.22,
+      0.389,
+      0.5,
+      1
+    ]
+  },
+  "regions_accuracy": "Approximate review bounds; accepted master is authoritative.",
+  "hero_preview": {
+    "source_sha256": "44b124d4cad3836b9e9fc8af5cecd2ff76230ccdefc9b3114dc634b1ebfb70d8",
+    "hero_source_sha256": "8a694836095a9e829e5012599e8693f3cf131ee713731261edb21dc582707730",
+    "source_size": [
+      1200,
+      1800
+    ],
+    "viewports": {
+      "central60": {
+        "crop": [
+          240,
+          0,
+          960,
+          1800
+        ],
+        "size": [
+          720,
+          1800
+        ]
+      },
+      "phone390": {
+        "crop": [
+          184,
+          0,
+          1016,
+          1800
+        ],
+        "size": [
+          390,
+          844
+        ]
+      }
+    },
+    "hero_origin": [
+      207,
+      548
+    ],
+    "hero_size": [
+      450,
+      900
+    ],
+    "actual_feet_y": 1440
+  },
+  "layer_allocation": {
+    "far": "Room walls, window/curtains, shelves, baseboard and complete opaque floor.",
+    "mid": "Bed and nightstand; clock removed and tabletop reconstructed. Binary alpha.",
+    "near": "Chair and draped blanket at left edge only. Binary alpha.",
+    "obj_alarm": "Separate clock, blank face and three transparent openings. Binary alpha."
+  },
+  "layer_candidates": {
+    "alarm_p_far": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "opaque",
+      "binary_alpha": true,
+      "sha256": "7ad7781f5b9924899c27b5c23f4f4b7c3bfa02f73d57f3674116eba0da6b074b",
+      "visible_bounds": [
+        0,
+        0,
+        1200,
+        1800
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false
+    },
+    "alarm_p_mid": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "b8b0fe2b2835f12dda2068f3616254258efa825d512640d239243e6551eba867",
+      "visible_bounds": [
+        659,
+        756,
+        1200,
+        1497
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false
+    },
+    "alarm_p_near": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "ed056810934d8ac8bec827836ba4c3e29bfbd6424d3c45ff5fe0933874979149",
+      "visible_bounds": [
+        0,
+        994,
+        148,
+        1515
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false
+    },
+    "alarm_p_obj_alarm": {
+      "result": "passed",
+      "size": [
+        1200,
+        1800
+      ],
+      "background": "alpha",
+      "binary_alpha": true,
+      "sha256": "ea382014487cd3e1e9414732a8f62cf49bd5d1c64170a2b1b93aacaec66d7140",
+      "visible_bounds": [
+        741,
+        839,
+        853,
+        979
+      ],
+      "visual_approval": "accepted",
+      "browser_verified": false
+    }
+  },
+  "candidate_review": "art-pipeline-v3/candidates/mobile_portrait/alarm/pilot-review-v002/index.html",
+  "anim_boxes": {},
+  "animation_placement": "Alarm ringing placement will be derived from accepted obj_alarm alpha, not from estimated master bounds.",
+  "finale_reference": {
+    "same_camera_and_geometry": true,
+    "changes_allowed": [
+      "pink sunrise disc instead of dawn stripe",
+      "one empty can on nightstand"
+    ]
+  },
+  "browser_verified": false,
+  "layer_acceptance": {
+    "record": "art-pipeline-v3/runs/mobile_portrait_alarm_publication/v001/approval.json",
+    "accepted_at": "2026-11-29T20:08:27.805194+00:00",
+    "scope": "Art only; no browser/runtime checks."
+  }
+}

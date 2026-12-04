@@ -1,0 +1,275 @@
+{
+  "scene_id": "crypto",
+  "status": "approved_visual",
+  "source_asset": "crypto_master",
+  "source_candidate": "art-pipeline-v3/candidates/crypto_master/v002.webp",
+  "source_sha256": "13de6a647df6856fd42ffa073ef63ae70fae31fa4d87bc381c34e1653bd5380c",
+  "canvas": [
+    3000,
+    1688
+  ],
+  "camera": {
+    "description": "slightly elevated three-quarter dark computer bedroom, desk/monitor left, chair in front below screen, closed cabinet rear-right, cropped bed/blanket lower-right, rear wall corner around x2035",
+    "calibration": "qualitative only; no measured3D calibration"
+  },
+  "negative_style": {
+    "dominant_background": "#0C0C0C",
+    "contours_hatching": "#F4F3EE",
+    "only_pink_region": "blank monitor display",
+    "black_pixel_count": 4443194,
+    "black_percent": 87.74079778830964
+  },
+  "regions_normalized_approximate": {
+    "room_corner_vertical": [
+      0.677,
+      0,
+      0.682,
+      0.49
+    ],
+    "rear_baseboard": [
+      0,
+      0.484,
+      1,
+      0.663
+    ],
+    "desk_with_legs": [
+      0.115,
+      0.433,
+      0.531,
+      0.789
+    ],
+    "chair_including_wheels": [
+      0.173,
+      0.493,
+      0.346,
+      0.871
+    ],
+    "two_cans": [
+      0.448,
+      0.377,
+      0.496,
+      0.472
+    ],
+    "rear_closed_cabinet": [
+      0.73,
+      0.302,
+      0.904,
+      0.591
+    ],
+    "foreground_bed_blanket": [
+      0.709,
+      0.714,
+      1,
+      1
+    ],
+    "quiet_actor_floor": [
+      0.535,
+      0.7,
+      0.705,
+      0.98
+    ],
+    "monitor_with_stand": [
+      0.192,
+      0.199,
+      0.429,
+      0.496
+    ]
+  },
+  "regions_accuracy": "Operator estimates for planning; source image is authoritative. Screen bounds/sample and cabinet local right edge measured.",
+  "monitor": {
+    "screen_exact_pink_bounds": [
+      615,
+      369,
+      1259,
+      728
+    ],
+    "pink_pixels": 210159,
+    "pink_components": 1,
+    "blank_interior_sample": {
+      "bounds": [
+        700,
+        420,
+        1150,
+        650
+      ],
+      "pixels": 103500,
+      "all_flat_pink": true
+    },
+    "body_with_stand_bounds_operator_estimate": [
+      575,
+      335,
+      1290,
+      837
+    ],
+    "inside_safe_area": true,
+    "content": "Entire display plain pink, no graph/UI/text. Small plain white bezel indicator noticed, no brand/lettering.",
+    "future_extraction": "Whole monitor body/display/neck/base only, reconstruct desk underneath in mid; alpha outside object."
+  },
+  "cabinet_safe_area_review": {
+    "local_measurement_roi": [
+      2600,
+      500,
+      2750,
+      800
+    ],
+    "rightmost_paper_exclusive_x": 2711,
+    "safe_area_right_x": 2700,
+    "excess_pixels": 11,
+    "note": "Tiny right cabinet edge exceeds nominal safe area; cabinet fully on canvas."
+  },
+  "layer_allocation": {
+    "far": "continuous opaque black walls and floor with original light corner/baseboard and sparse floor structural strokes; reconstruct behind furniture, no furniture silhouettes/pink",
+    "back": "rear-right closed storage cabinet only, including its feet and contour/hatching; no baseboard/corner/floor marks; alpha",
+    "mid": "left desk, chair including base/wheels, exactly two unbranded cans; restore desktop/hatching beneath removed monitor/stand/base; alpha outside physical surfaces, through chair/base gaps",
+    "near": "cropped lower-right bed edge and blanket only; no room lines/desk/cabinet; alpha",
+    "obj_monitor": "whole monitor bezel/display/neck/base at original coordinates; one blank pink display, alpha outside",
+    "dive_monitor": "new full-frame close-up of approved monitor, completely blank flat pink display for runtime graph; opaque"
+  },
+  "review_notes": [
+    "Desk/chair now inset and visible within main safe area, empty lower-center preserved.",
+    "Rear cabinet right edge approximately12px beyond nominal safe boundaryx2700, disclosed for visual acceptance.",
+    "Bed is naturally cropped by right/bottom edges; its visible left contour reaches aboutx2130, farther left than the prompt guide2450, but lower-center acting area remains open.",
+    "Sparse floor strokes are geometry on far, not additional props or bright pink reflections."
+  ],
+  "runtime_checks": "No actor/camera/parallax/hotspot/dive/graph overlay tests.",
+  "source_game_path": "public/art/v3/_masters/crypto.webp",
+  "source_game_sha256": "13de6a647df6856fd42ffa073ef63ae70fae31fa4d87bc381c34e1653bd5380c",
+  "approval_record": "art-pipeline-v3/runs/crypto_master/20261126T191006286878Z/approval.json",
+  "far_candidate": {
+    "asset_id": "crypto_far",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/crypto_far/v001.webp",
+    "sha256": "aa39c7806ac96ec1f1a8b30829be695bc597c1204fa46dbf5bb7648dadb10d3a",
+    "technical_review": "art-pipeline-v3/runs/crypto_far/20261126T191359025741Z/technical-review-v001.json",
+    "residuals": [
+      "Sampled room/baseboard/floor anchors differ0-3px from master.",
+      "Hidden baseboard continuations and hatching/floor stroke details reconstructed qualitatively, not pixel-exact."
+    ],
+    "source_game_path": "public/art/v3/crypto/far.webp",
+    "source_game_sha256": "aa39c7806ac96ec1f1a8b30829be695bc597c1204fa46dbf5bb7648dadb10d3a",
+    "approval_record": "art-pipeline-v3/runs/crypto_far/20261126T191359025741Z/approval.json"
+  },
+  "back_candidate": {
+    "asset_id": "crypto_back",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/crypto_back/v001.webp",
+    "sha256": "a455a2763515eb6ef7403aecfe4f7598c5285b85372917d8949187d8c8905f66",
+    "technical_review": "art-pipeline-v3/runs/crypto_back/20261127T123655632780Z/technical-review-v001.json",
+    "static_composite": "art-pipeline-v3/candidates/crypto_back/composite-v001.png",
+    "visible_bounds": [
+      2188,
+      506,
+      2716,
+      1003
+    ],
+    "residuals": [
+      "Cabinet outline and hatching regenerated, not pixel-exact; sampled anchors recorded.",
+      "Candidate visible bounds[2188,506,2716,1003], retains approved cabinet position near right safe boundary; local contour/fringe may extend a few pixels farther."
+    ],
+    "source_game_path": "public/art/v3/crypto/back.webp",
+    "source_game_sha256": "a455a2763515eb6ef7403aecfe4f7598c5285b85372917d8949187d8c8905f66",
+    "approval_record": "art-pipeline-v3/runs/crypto_back/20261127T123655632780Z/approval.json"
+  },
+  "mid_candidate": {
+    "asset_id": "crypto_mid",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/crypto_mid/v001.webp",
+    "sha256": "296a31d46153aa9a5ee8c71e55a0ad6507ae684b96a6cb301f698ce7b2cbd6a0",
+    "technical_review": "art-pipeline-v3/runs/crypto_mid/20261127T124018417598Z/technical-review-v001.json",
+    "static_composite": "art-pipeline-v3/candidates/crypto_mid/composite-v001.png",
+    "visible_bounds": [
+      338,
+      634,
+      1595,
+      1477
+    ],
+    "residuals": [
+      "Shared composition preserved. Sampled can/desk edges differ 0–4px; wheel outline ROI bounds differ 0–1px. Hatching and monitor-occluded tabletop reconstructed, not pixel-identical.",
+      "Static far/back/mid composite inspected; no claim of runtime camera, actor, parallax, hotspot or dive validation."
+    ],
+    "source_game_path": "public/art/v3/crypto/mid.webp",
+    "source_game_sha256": "296a31d46153aa9a5ee8c71e55a0ad6507ae684b96a6cb301f698ce7b2cbd6a0",
+    "approval_record": "art-pipeline-v3/runs/crypto_mid/20261127T124018417598Z/approval.json"
+  },
+  "near_candidate": {
+    "asset_id": "crypto_near",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/crypto_near/v001.webp",
+    "sha256": "92ef61fbb6f37f9339a9fff15b5632ce2db27654bf6a7ed3df1cda9d6b1a899f",
+    "technical_review": "art-pipeline-v3/runs/crypto_near/20261127T124626722318Z/technical-review-v001.json",
+    "static_composite": "art-pipeline-v3/candidates/crypto_near/composite-v001.png",
+    "visible_bounds": [
+      2125,
+      1205,
+      3000,
+      1688
+    ],
+    "residuals": [
+      "Sampled paper silhouette anchors differ 0–3px from master; hatching and local contour details regenerated, not pixel-exact.",
+      "49 approved assets unchanged. Static far/back/mid/near composite reviewed; monitor intentionally absent until its separate object layer is produced.",
+      "Current far has no paper pixels beneath opaque black folds; physical opacity verified directly by alpha and interior samples, not an observed floor-stroke overlap.",
+      "Runtime camera, actors, parallax, click and dive not tested."
+    ],
+    "source_game_path": "public/art/v3/crypto/near.webp",
+    "source_game_sha256": "92ef61fbb6f37f9339a9fff15b5632ce2db27654bf6a7ed3df1cda9d6b1a899f",
+    "approval_record": "art-pipeline-v3/runs/crypto_near/20261127T124626722318Z/approval.json"
+  },
+  "obj_monitor_candidate": {
+    "asset_id": "crypto_obj_monitor",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/crypto_obj_monitor/v001.webp",
+    "sha256": "54739df72cb03451e8d1fb4a4419b119cc5e9e79cb07b170cb2750016ebd0ae7",
+    "technical_review": "art-pipeline-v3/runs/crypto_obj_monitor/20261127T124955814536Z/technical-review-v001.json",
+    "static_composite": "art-pipeline-v3/candidates/crypto_obj_monitor/composite-v001.png",
+    "visible_bounds": [
+      573,
+      334,
+      1288,
+      838
+    ],
+    "screen_pink_bounds": [
+      612,
+      369,
+      1260,
+      732
+    ],
+    "residuals": [
+      "Sampled frame and base paper edges differ 0–4px; pink bounds [612,369,1260,732] versus master [615,369,1259,728]. Small contour/stand hatching variations, not pixel-identical.",
+      "Full static far/back/mid/near/monitor composite reviewed; monitor base sits on restored desktop, no conspicuous gap or leftover background patch.",
+      "Runtime camera/actors/parallax/hotspot/dive/graph overlay not tested."
+    ],
+    "source_game_path": "public/art/v3/crypto/obj_monitor.webp",
+    "source_game_sha256": "54739df72cb03451e8d1fb4a4419b119cc5e9e79cb07b170cb2750016ebd0ae7",
+    "approval_record": "art-pipeline-v3/runs/crypto_obj_monitor/20261127T124955814536Z/approval.json"
+  },
+  "dive_monitor_candidate": {
+    "asset_id": "crypto_dive_monitor",
+    "status": "approved_visual",
+    "candidate": "art-pipeline-v3/candidates/crypto_dive_monitor/v001.webp",
+    "sha256": "7bde1bbbecb74f0c23be666920ef879f6c3c20ae13f8cf024115c10067027470",
+    "technical_review": "art-pipeline-v3/runs/crypto_dive_monitor/20261127T125445895787Z/technical-review-v001.json",
+    "pink_bounds": [
+      73,
+      59,
+      2934,
+      1630
+    ],
+    "blank_central80": {
+      "roi": [
+        300,
+        169,
+        2700,
+        1519
+      ],
+      "pixels": 3240000,
+      "all_flat_pink": true
+    },
+    "residuals": [
+      "Close-up perspective reconstructed qualitatively from approved object; this is a new shot, not a scaled pixel-exact extraction.",
+      "Runtime dive transition, graph overlay, camera and hotspot interaction not tested."
+    ],
+    "source_game_path": "public/art/v3/crypto/dive_monitor.webp",
+    "source_game_sha256": "7bde1bbbecb74f0c23be666920ef879f6c3c20ae13f8cf024115c10067027470",
+    "approval_record": "art-pipeline-v3/runs/crypto_dive_monitor/20261127T125445895787Z/approval.json"
+  }
+}
