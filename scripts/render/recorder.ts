@@ -17,16 +17,25 @@ const JPEG_QUALITY = 92
 const easeInOut = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2)
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms))
 
+export interface RecorderOptions {
+  /** Лёгкое движение мыши для параллакса (на телефоне выключено). */
+  drift: boolean
+  /** Слоу-мо: во сколько раз медленнее идёт сама анимация страницы (часы тикают реже). */
+  slow: number
+  /** Во сколько раз растянуть паузы и переходы между панелями. */
+  pace: number
+}
+
 export class Recorder {
   private index = 0
   private startedAt = Date.now()
   private total = 0
   private readonly page: Page
   private readonly framesDir: string
-  private readonly options: { drift: boolean }
+  private readonly options: RecorderOptions
 
   // Параметры-свойства (`private readonly` в аргументах) Node в режиме strip-only не поддерживает.
-  constructor(page: Page, framesDir: string, options: { drift: boolean }) {
+  constructor(page: Page, framesDir: string, options: RecorderOptions) {
     this.page = page
     this.framesDir = framesDir
     this.options = options
@@ -56,7 +65,7 @@ export class Recorder {
         for (let i = 0; i < (count ?? 0); i += 1) window.__clock?.tick(ms ?? 0)
         await window.__clock?.settle()
       },
-      [ticks, TICK_MS] as const,
+      [ticks, TICK_MS / this.options.slow] as const,
     )
   }
 
@@ -106,9 +115,9 @@ export class Recorder {
     )
   }
 
-  /** Держит кадр `seconds` секунд видео. */
+  /** Держит кадр `seconds` секунд видео (до растяжения `pace`). */
   async hold(seconds: number): Promise<void> {
-    const frames = Math.round(seconds * VIDEO_FPS)
+    const frames = Math.round(seconds * this.options.pace * VIDEO_FPS)
     for (let i = 0; i < frames; i += 1) await this.capture()
   }
 
@@ -119,7 +128,7 @@ export class Recorder {
       if (!scroller) throw new Error('Не найден .scroller')
       return scroller.scrollTop / scroller.clientHeight
     })
-    const frames = Math.max(1, Math.round(seconds * VIDEO_FPS))
+    const frames = Math.max(1, Math.round(seconds * this.options.pace * VIDEO_FPS))
     for (let i = 1; i <= frames; i += 1) {
       const position = from + (to - from) * easeInOut(i / frames)
       await this.page.evaluate((p) => {

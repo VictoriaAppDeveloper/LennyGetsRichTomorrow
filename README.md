@@ -108,7 +108,12 @@ pnpm render:stills            # renders/contra/*.jpg, 1600 × 1200, one per pane
 ```
 
 A visible browser window is used so the real GPU draws the scene (`RENDER_HEADLESS=1` renders
-without a window, but much slower). Add `--crf=22` to the command for a smaller file.
+without a window, but much slower).
+
+Options: `--slow=1.5` slows the animation itself (slow motion) and `--pace=1.5` stretches the
+pauses and transitions (both default to 1.5; `1` is the original speed). The bitrate is capped so the
+file stays under `--max-mb` (150 by default, Contra's limit is 200 MB); `--encode-only` re-encodes
+the existing frames, e.g. `pnpm render:video --encode-only --max-mb=120`.
 
 ## Project structure
 

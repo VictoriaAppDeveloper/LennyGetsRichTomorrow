@@ -73,7 +73,7 @@ Code: https://github.com/VictoriaAppDeveloper/LennyGetsRichTomorrow
 2. `renders/contra/01-alarm.jpg` … `06-finale.jpg` — по кадру на панель, 1600 × 1200. Команда: `pnpm render:stills`.
 3. `renders/lenny-tour-mobile.mp4` — вертикальное видео, 780 × 1688. Команда: `pnpm render:mobile`.
 
-Перед загрузкой проверь размер файлов: у Contra лимит 200 МБ. Если видео тяжелее, перерендери кодирование с `--crf=22`.
+Перед загрузкой проверь размер файлов: у Contra лимит 200 МБ. Скрипт сам ограничивает битрейт (по умолчанию файл ≤ 150 МБ); если нужно меньше, пересобери MP4 из готовых кадров: `pnpm render:video --encode-only --max-mb=120`.
 
 ## 7. Что проверить перед публикацией
 
