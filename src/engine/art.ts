@@ -2,8 +2,8 @@ import registry from './art.generated.json'
 import animationRegistry from './character-anim.generated.json'
 import type { CharacterAnimationArt } from './characterAnim.types'
 
-/** Режим проверки новых артов: использует только технически принятые файлы v3. */
-export const ART_V3 = new URLSearchParams(location.search).get('art') === 'v3'
+/** Набор v3 — основной и единственный рабочий: используются только технически принятые файлы (параметр `?art=v3` больше не нужен). Ветки старого стиля в движке пока остаются как мёртвый код. */
+export const ART_V3 = true
 
 /** Конечный реестр создаёт pnpm art:sync; черновики сюда не попадают. */
 const accepted: Readonly<Record<string, string>> = registry
