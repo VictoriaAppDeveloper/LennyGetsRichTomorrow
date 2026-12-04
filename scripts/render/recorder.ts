@@ -21,12 +21,16 @@ export class Recorder {
   private index = 0
   private startedAt = Date.now()
   private total = 0
+  private readonly page: Page
+  private readonly framesDir: string
+  private readonly options: { drift: boolean }
 
-  constructor(
-    private readonly page: Page,
-    private readonly framesDir: string,
-    private readonly options: { drift: boolean },
-  ) {}
+  // Параметры-свойства (`private readonly` в аргументах) Node в режиме strip-only не поддерживает.
+  constructor(page: Page, framesDir: string, options: { drift: boolean }) {
+    this.page = page
+    this.framesDir = framesDir
+    this.options = options
+  }
 
   /** Создаёт чистую папку для кадров. */
   async prepare(): Promise<void> {
