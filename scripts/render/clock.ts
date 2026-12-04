@@ -35,9 +35,26 @@ export function installVirtualClock(): void {
   window.cancelAnimationFrame = (id) => {
     queue.delete(id)
   }
+  // CSS-анимации и переходы (веки в POV-кадре, пузыри реплик, пульсация предметов) идут по
+  // настоящим часам браузера, а съёмка кадра занимает сотни миллисекунд: без этого они в видео
+  // моргали бы и пульсировали в разы чаще. Ставим их на паузу и ведём по виртуальному времени.
+  const startedAt = new WeakMap<Animation, number>()
+  function syncAnimations(): void {
+    for (const animation of document.getAnimations()) {
+      let start = startedAt.get(animation)
+      if (start === undefined) {
+        start = now
+        startedAt.set(animation, start)
+        animation.pause()
+      }
+      animation.currentTime = now - start
+    }
+  }
+
   window.__clock = {
     tick(ms) {
       now += ms
+      syncAnimations()
       const callbacks = [...queue.values()]
       queue.clear()
       for (const callback of callbacks) callback(now)
