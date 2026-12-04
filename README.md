@@ -10,7 +10,7 @@
 
 Vue 3 · Three.js · TypeScript · Vite
 
-<!-- TODO: add the live demo link here -->
+**[▶ Live demo](https://lennygetsrichtomorrow.gh3dhl783.workers.dev/)**
 
 </div>
 
